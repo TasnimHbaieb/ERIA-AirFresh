@@ -1,0 +1,247 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact — ERIA AirFresh</title>
+  <meta name="description" content="Contactez l'atelier ERIA AirFresh pour une question produit, un conseil olfactif ou un partenariat professionnel.">
+  <link rel="icon" href="../assets/icons/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap">
+  <script>
+    try {
+      const savedTheme = localStorage.getItem('eria-theme');
+      if (savedTheme === 'dark' || (!savedTheme && window.matchMedia('(prefers-color-scheme: dark)').matches)) {
+        document.documentElement.dataset.theme = 'dark';
+      }
+    } catch {
+      /* Ignorer si localStorage est inaccessible */
+    }
+  </script>
+  <link rel="stylesheet" href="../css/main.css">
+  <script type="module" src="../js/main.js"></script>
+</head>
+<body data-page="contact" data-base-path="..">
+  <a class="skip-link" href="#main-content">Aller au contenu principal</a>
+  <div id="live-announcer" class="visually-hidden" aria-live="polite" aria-atomic="true"></div>
+
+  <header class="site-header">
+    <div class="container site-header__inner">
+      <a class="site-header__brand" href="../index.html" aria-label="ERIA AirFresh — Accueil">
+        <span class="site-header__logo-mark" aria-hidden="true">
+          <svg class="icon"><use href="../assets/icons/sprite.svg#icon-leaf"></use></svg>
+        </span>
+        <span class="site-header__brand-text">
+          <span class="site-header__brand-name">ERIA AirFresh</span>
+          <span class="site-header__brand-sub">Atelier botanique</span>
+        </span>
+      </a>
+
+      <nav class="site-nav" aria-label="Navigation principale">
+        <div id="primary-navigation" class="site-nav__drawer" data-nav-drawer>
+          <ul class="site-nav__list">
+            <li><a class="site-nav__link" href="../index.html">Accueil</a></li>
+            <li><a class="site-nav__link" href="./products.html">Catalogue</a></li>
+            <li><a class="site-nav__link" href="./about.html">À propos</a></li>
+            <li><a class="site-nav__link site-nav__link--active" href="./contact.html" aria-current="page">Contact</a></li>
+          </ul>
+        </div>
+      </nav>
+
+      <div class="site-header__actions">
+        <a class="icon-btn site-header__fav-link" href="./products.html?favorites=1" aria-label="Voir mes produits favoris">
+          <svg class="icon" aria-hidden="true"><use href="../assets/icons/sprite.svg#icon-heart"></use></svg>
+          <span class="favorites-pill" data-favorites-count>0</span>
+        </a>
+        <button class="icon-btn" type="button" data-theme-toggle aria-pressed="false" aria-label="Activer le mode sombre">
+          <svg class="icon" aria-hidden="true"><use href="../assets/icons/sprite.svg#icon-moon"></use></svg>
+          <span data-theme-label>Sombre</span>
+        </button>
+        <button class="site-nav__toggle" type="button" data-nav-toggle aria-expanded="false" aria-controls="primary-navigation" aria-label="Ouvrir le menu de navigation">
+          <svg class="icon" aria-hidden="true"><use href="../assets/icons/sprite.svg#icon-menu"></use></svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <section class="page-banner">
+      <div class="container page-banner__inner">
+        <span class="eyebrow">Échanger avec l'atelier</span>
+        <h1>Nous contacter</h1>
+        <p class="lead">
+          Une question sur une pyramide olfactive, un conseil pour parfumer un grand volume ou une demande professionnelle ? Écrivez-nous via le formulaire ci-dessous.
+        </p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container contact-layout">
+        <aside class="contact-aside" aria-label="Coordonnées fictives de la marque">
+          <div class="contact-card">
+            <h2>Atelier &amp; Showroom</h2>
+            <p>Notre équipe répond du lundi au vendredi, de 9 h 30 à 18 h.</p>
+            <div class="contact-card__list">
+              <div class="contact-card__item">
+                <span class="contact-card__label">Adresse</span>
+                <span>14 Rue des Herbages, 69002 Lyon (adresse fictive)</span>
+              </div>
+              <div class="contact-card__item">
+                <span class="contact-card__label">E-mail</span>
+                <span>bonjour@eria-airfresh.exemple</span>
+              </div>
+              <div class="contact-card__item">
+                <span class="contact-card__label">Téléphone</span>
+                <span>+33 (0)4 72 00 00 00 (numéro fictif)</span>
+              </div>
+              <div class="contact-card__item">
+                <span class="contact-card__label">Délai de réponse</span>
+                <span>Sous 48 heures ouvrées</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="contact-card">
+            <h3>Note de démonstration</h3>
+            <p>Ce formulaire fonctionne entièrement côté client pour la démonstration universitaire : aucune donnée personnelle n'est transmise ni stockée sur un serveur.</p>
+          </div>
+        </aside>
+
+        <div class="contact-form-panel">
+          <form id="contact-form" class="form" action="#" method="post">
+            <div class="form__row">
+              <div class="form__field">
+                <label class="form__label" for="contact-lastname">
+                  Nom <span class="form__required" aria-hidden="true">*</span>
+                </label>
+                <input id="contact-lastname" class="form__control" type="text" name="lastname" autocomplete="family-name" required minlength="2" placeholder="Laurent" aria-describedby="contact-lastname-error">
+                <p id="contact-lastname-error" class="form__error" role="alert"></p>
+              </div>
+
+              <div class="form__field">
+                <label class="form__label" for="contact-firstname">
+                  Prénom <span class="form__required" aria-hidden="true">*</span>
+                </label>
+                <input id="contact-firstname" class="form__control" type="text" name="firstname" autocomplete="given-name" required minlength="2" placeholder="Camille" aria-describedby="contact-firstname-error">
+                <p id="contact-firstname-error" class="form__error" role="alert"></p>
+              </div>
+            </div>
+
+            <div class="form__field">
+              <label class="form__label" for="contact-email">
+                Adresse e-mail <span class="form__required" aria-hidden="true">*</span>
+              </label>
+              <input id="contact-email" class="form__control" type="email" name="email" autocomplete="email" required placeholder="camille.laurent@exemple.fr" aria-describedby="contact-email-error">
+              <p id="contact-email-error" class="form__error" role="alert"></p>
+            </div>
+
+            <div class="form__row">
+              <div class="form__field">
+                <label class="form__label" for="contact-type">
+                  Type de demande <span class="form__required" aria-hidden="true">*</span>
+                </label>
+                <select id="contact-type" class="form__control" name="requestType" required aria-describedby="contact-type-error">
+                  <option value="">Sélectionnez un motif</option>
+                  <option value="conseil">Conseil olfactif &amp; produit</option>
+                  <option value="partenariat">Partenariat boutique / hôtel</option>
+                  <option value="presse">Demande presse</option>
+                  <option value="autre">Autre question</option>
+                </select>
+                <p id="contact-type-error" class="form__error" role="alert"></p>
+              </div>
+
+              <div class="form__field">
+                <label class="form__label" for="contact-subject">
+                  Sujet <span class="form__required" aria-hidden="true">*</span>
+                </label>
+                <input id="contact-subject" class="form__control" type="text" name="subject" required minlength="3" placeholder="Conseil pour un salon de 35 m²" aria-describedby="contact-subject-error">
+                <p id="contact-subject-error" class="form__error" role="alert"></p>
+              </div>
+            </div>
+
+            <div class="form__field">
+              <label class="form__label" for="contact-message">
+                Message <span class="form__required" aria-hidden="true">*</span>
+              </label>
+              <textarea id="contact-message" class="form__control" name="message" required minlength="15" placeholder="Décrivez votre besoin ou la pièce que vous souhaitez parfumer..." aria-describedby="contact-message-error"></textarea>
+              <p id="contact-message-error" class="form__error" role="alert"></p>
+            </div>
+
+            <div class="form__field">
+              <div class="form__checkbox-wrap">
+                <input id="contact-consent" class="form__checkbox" type="checkbox" name="consent" required aria-describedby="contact-consent-error">
+                <label class="form__checkbox-label" for="contact-consent">
+                  J'accepte que les informations saisies soient traitées localement dans le cadre de cette simulation de prise de contact. <span class="form__required" aria-hidden="true">*</span>
+                </label>
+              </div>
+              <p id="contact-consent-error" class="form__error" role="alert"></p>
+            </div>
+
+            <div class="cluster">
+              <button class="btn btn--primary" type="submit">Envoyer le message</button>
+            </div>
+
+            <div id="contact-status" class="form__status" role="status" aria-live="polite"></div>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="site-footer__grid">
+        <div>
+          <a class="site-header__brand" href="../index.html">
+            <span class="site-header__logo-mark" aria-hidden="true">
+              <svg class="icon"><use href="../assets/icons/sprite.svg#icon-leaf"></use></svg>
+            </span>
+            <span class="site-header__brand-text">
+              <span class="site-header__brand-name">ERIA AirFresh</span>
+              <span class="site-header__brand-sub">Atelier botanique</span>
+            </span>
+          </a>
+          <p class="site-footer__brand-desc">
+            Parfums d'intérieur, diffuseurs et brumes botaniques formulés pour une atmosphère sereine et durable.
+          </p>
+        </div>
+
+        <div>
+          <h2 class="site-footer__heading">Navigation</h2>
+          <ul class="site-footer__list">
+            <li><a class="site-footer__link" href="../index.html">Accueil</a></li>
+            <li><a class="site-footer__link" href="./products.html">Catalogue produits</a></li>
+            <li><a class="site-footer__link" href="./about.html">À propos d'ERIA</a></li>
+            <li><a class="site-footer__link" href="./contact.html">Contact</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h2 class="site-footer__heading">Catégories</h2>
+          <ul class="site-footer__list">
+            <li><a class="site-footer__link" href="./products.html?category=diffuseurs">Diffuseurs</a></li>
+            <li><a class="site-footer__link" href="./products.html?category=sprays">Sprays d'ambiance</a></li>
+            <li><a class="site-footer__link" href="./products.html?category=bougies">Bougies botaniques</a></li>
+            <li><a class="site-footer__link" href="./products.html?category=brumes">Brumes de linge</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h2 class="site-footer__heading">Atelier fictif</h2>
+          <ul class="site-footer__list">
+            <li class="site-footer__link">14 Rue des Herbages, 69002 Lyon</li>
+            <li class="site-footer__link">bonjour@eria-airfresh.exemple</li>
+            <li class="site-footer__link">Projet universitaire — Sans vente réelle</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="site-footer__bottom">
+        <p>© 2026 ERIA AirFresh — Marque fictive réalisée dans le cadre d'un projet d'intégration Web.</p>
+        <p>HTML5 sémantique • CSS3 natif • JavaScript ES6 • WCAG 2.2 AA</p>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>

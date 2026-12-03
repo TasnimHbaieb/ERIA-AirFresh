@@ -1,0 +1,22 @@
+# Système & IDE
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Environnements & dépendances éventuelles
+node_modules/
+.env
+.env.local
+
+# Fichiers temporaires & logs
+*.log
+*.tmp
+temp/
+scratch/
+
+# Captures locales non validées
+*.bak

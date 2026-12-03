@@ -1,0 +1,232 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Catalogue produits — ERIA AirFresh</title>
+  <meta name="description" content="Explorez les diffuseurs, sprays d'ambiance, bougies botaniques et brumes de linge ERIA AirFresh.">
+  <link rel="icon" href="../assets/icons/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap">
+  <script>
+    try {
+      const savedTheme = localStorage.getItem('eria-theme');
+      if (savedTheme === 'dark' || (!savedTheme && window.matchMedia('(prefers-color-scheme: dark)').matches)) {
+        document.documentElement.dataset.theme = 'dark';
+      }
+    } catch {
+      /* Ignorer si localStorage est inaccessible */
+    }
+  </script>
+  <link rel="stylesheet" href="../css/main.css">
+  <script type="module" src="../js/main.js"></script>
+</head>
+<body data-page="products" data-base-path="..">
+  <a class="skip-link" href="#main-content">Aller au contenu principal</a>
+  <div id="live-announcer" class="visually-hidden" aria-live="polite" aria-atomic="true"></div>
+
+  <header class="site-header">
+    <div class="container site-header__inner">
+      <a class="site-header__brand" href="../index.html" aria-label="ERIA AirFresh — Accueil">
+        <span class="site-header__logo-mark" aria-hidden="true">
+          <svg class="icon"><use href="../assets/icons/sprite.svg#icon-leaf"></use></svg>
+        </span>
+        <span class="site-header__brand-text">
+          <span class="site-header__brand-name">ERIA AirFresh</span>
+          <span class="site-header__brand-sub">Atelier botanique</span>
+        </span>
+      </a>
+
+      <nav class="site-nav" aria-label="Navigation principale">
+        <div id="primary-navigation" class="site-nav__drawer" data-nav-drawer>
+          <ul class="site-nav__list">
+            <li><a class="site-nav__link" href="../index.html">Accueil</a></li>
+            <li><a class="site-nav__link site-nav__link--active" href="./products.html" aria-current="page">Catalogue</a></li>
+            <li><a class="site-nav__link" href="./about.html">À propos</a></li>
+            <li><a class="site-nav__link" href="./contact.html">Contact</a></li>
+          </ul>
+        </div>
+      </nav>
+
+      <div class="site-header__actions">
+        <a class="icon-btn site-header__fav-link" href="./products.html?favorites=1" aria-label="Voir mes produits favoris">
+          <svg class="icon" aria-hidden="true"><use href="../assets/icons/sprite.svg#icon-heart"></use></svg>
+          <span class="favorites-pill" data-favorites-count>0</span>
+        </a>
+        <button class="icon-btn" type="button" data-theme-toggle aria-pressed="false" aria-label="Activer le mode sombre">
+          <svg class="icon" aria-hidden="true"><use href="../assets/icons/sprite.svg#icon-moon"></use></svg>
+          <span data-theme-label>Sombre</span>
+        </button>
+        <button class="site-nav__toggle" type="button" data-nav-toggle aria-expanded="false" aria-controls="primary-navigation" aria-label="Ouvrir le menu de navigation">
+          <svg class="icon" aria-hidden="true"><use href="../assets/icons/sprite.svg#icon-menu"></use></svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <section class="page-banner">
+      <div class="container page-banner__inner">
+        <span class="eyebrow">Collection complète</span>
+        <h1>Parfums d'intérieur &amp; rituels botaniques</h1>
+        <p class="lead">
+          Recherchez une fragrance, filtrez par famille de diffusion ou retrouvez vos coups de cœur enregistrés.
+        </p>
+      </div>
+    </section>
+
+    <section class="section" aria-labelledby="catalog-heading">
+      <div class="container">
+        <h2 id="catalog-heading" class="visually-hidden">Liste des produits ERIA AirFresh</h2>
+
+        <div class="toolbar-container">
+          <div class="catalog-toolbar" role="search" aria-label="Filtrer les produits">
+            <div class="catalog-toolbar__controls">
+              <div class="catalog-toolbar__search">
+                <label class="visually-hidden" for="catalog-search">Rechercher un produit</label>
+                <span class="catalog-toolbar__search-icon" aria-hidden="true">
+                  <svg class="icon"><use href="../assets/icons/sprite.svg#icon-search"></use></svg>
+                </span>
+                <input id="catalog-search" class="form__control catalog-toolbar__search-input" type="search" placeholder="Rechercher par nom, plante ou note (ex. cèdre, figuier)...">
+              </div>
+
+              <div class="catalog-toolbar__filters" role="group" aria-label="Filtrer par catégorie">
+                <button class="filter-chip is-active" type="button" data-filter-category="all" aria-pressed="true">Tous</button>
+                <button class="filter-chip" type="button" data-filter-category="diffuseurs" aria-pressed="false">Diffuseurs</button>
+                <button class="filter-chip" type="button" data-filter-category="sprays" aria-pressed="false">Sprays</button>
+                <button class="filter-chip" type="button" data-filter-category="bougies" aria-pressed="false">Bougies</button>
+                <button class="filter-chip" type="button" data-filter-category="brumes" aria-pressed="false">Brumes</button>
+                <button class="filter-chip" type="button" data-filter-favorites aria-pressed="false">Mes favoris</button>
+              </div>
+            </div>
+
+            <div class="catalog-toolbar__meta">
+              <p id="catalog-count" class="catalog-toolbar__count">10 produits disponibles</p>
+              <div class="catalog-toolbar__sort-group">
+                <label class="form__label" for="catalog-sort">Trier par</label>
+                <select id="catalog-sort" class="form__control">
+                  <option value="featured">Sélection ERIA</option>
+                  <option value="price-asc">Prix croissant</option>
+                  <option value="price-desc">Prix décroissant</option>
+                  <option value="name-asc">Nom (A – Z)</option>
+                </select>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div id="catalog-grid" class="grid grid--catalog">
+          <!-- Contenu statique de repli accessible sans JavaScript -->
+          <div class="product-card-slot">
+            <article class="product-card product-card--featured">
+              <div class="product-card__media">
+                <picture>
+                  <source type="image/jpeg" srcset="../assets/images/diff-bois-cedre-400w.jpg 400w, ../assets/images/diff-bois-cedre-800w.jpg 800w" sizes="(max-width: 40rem) 92vw, 22rem">
+                  <img class="product-card__image" src="../assets/images/diff-bois-cedre-800w.jpg" alt="Diffuseur Cèdre et Sauge Blanche" width="800" height="800" loading="lazy">
+                </picture>
+              </div>
+              <div class="product-card__body">
+                <div class="product-card__meta">
+                  <span class="product-card__category">Diffuseurs</span>
+                  <span>200 ml</span>
+                </div>
+                <h3 class="product-card__title"><a class="product-card__title-link" href="./product-detail.html?id=diff-bois-cedre">Diffuseur Cèdre &amp; Sauge Blanche</a></h3>
+                <p class="product-card__description">Un équilibre boisé et aromatique qui ancre votre salon dans une sérénité durable.</p>
+                <div class="product-card__footer">
+                  <span class="product-card__price">48 €</span>
+                  <a class="btn btn--secondary btn--sm product-card__button" href="./product-detail.html?id=diff-bois-cedre">Découvrir</a>
+                </div>
+              </div>
+            </article>
+          </div>
+
+          <div class="product-card-slot">
+            <article class="product-card product-card--featured">
+              <div class="product-card__media">
+                <picture>
+                  <source type="image/jpeg" srcset="../assets/images/spray-figuier-sauvage-400w.jpg 400w, ../assets/images/spray-figuier-sauvage-800w.jpg 800w" sizes="(max-width: 40rem) 92vw, 22rem">
+                  <img class="product-card__image" src="../assets/images/spray-figuier-sauvage-800w.jpg" alt="Spray d'Ambiance Figuier Sauvage" width="800" height="800" loading="lazy">
+                </picture>
+              </div>
+              <div class="product-card__body">
+                <div class="product-card__meta">
+                  <span class="product-card__category">Sprays d'ambiance</span>
+                  <span>100 ml</span>
+                </div>
+                <h3 class="product-card__title"><a class="product-card__title-link" href="./product-detail.html?id=spray-figuier-sauvage">Spray d'Ambiance Figuier Sauvage</a></h3>
+                <p class="product-card__description">La fraîcheur verte des feuilles de figuier froissées sous le soleil d'été.</p>
+                <div class="product-card__footer">
+                  <span class="product-card__price">32 €</span>
+                  <a class="btn btn--secondary btn--sm product-card__button" href="./product-detail.html?id=spray-figuier-sauvage">Découvrir</a>
+                </div>
+              </div>
+            </article>
+          </div>
+        </div>
+
+        <div id="catalog-empty" class="catalog-empty" hidden>
+          <h3>Aucun produit ne correspond à votre recherche</h3>
+          <p>Essayez un autre mot-clé ou réinitialisez les filtres actifs pour afficher l'ensemble du catalogue.</p>
+          <button class="btn btn--primary" type="button" data-reset-filters>Réinitialiser les filtres</button>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="site-footer__grid">
+        <div>
+          <a class="site-header__brand" href="../index.html">
+            <span class="site-header__logo-mark" aria-hidden="true">
+              <svg class="icon"><use href="../assets/icons/sprite.svg#icon-leaf"></use></svg>
+            </span>
+            <span class="site-header__brand-text">
+              <span class="site-header__brand-name">ERIA AirFresh</span>
+              <span class="site-header__brand-sub">Atelier botanique</span>
+            </span>
+          </a>
+          <p class="site-footer__brand-desc">
+            Parfums d'intérieur, diffuseurs et brumes botaniques formulés pour une atmosphère sereine et durable.
+          </p>
+        </div>
+
+        <div>
+          <h2 class="site-footer__heading">Navigation</h2>
+          <ul class="site-footer__list">
+            <li><a class="site-footer__link" href="../index.html">Accueil</a></li>
+            <li><a class="site-footer__link" href="./products.html">Catalogue produits</a></li>
+            <li><a class="site-footer__link" href="./about.html">À propos d'ERIA</a></li>
+            <li><a class="site-footer__link" href="./contact.html">Contact</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h2 class="site-footer__heading">Catégories</h2>
+          <ul class="site-footer__list">
+            <li><a class="site-footer__link" href="./products.html?category=diffuseurs">Diffuseurs</a></li>
+            <li><a class="site-footer__link" href="./products.html?category=sprays">Sprays d'ambiance</a></li>
+            <li><a class="site-footer__link" href="./products.html?category=bougies">Bougies botaniques</a></li>
+            <li><a class="site-footer__link" href="./products.html?category=brumes">Brumes de linge</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h2 class="site-footer__heading">Atelier fictif</h2>
+          <ul class="site-footer__list">
+            <li class="site-footer__link">14 Rue des Herbages, 69002 Lyon</li>
+            <li class="site-footer__link">bonjour@eria-airfresh.exemple</li>
+            <li class="site-footer__link">Projet universitaire — Sans vente réelle</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="site-footer__bottom">
+        <p>© 2026 ERIA AirFresh — Marque fictive réalisée dans le cadre d'un projet d'intégration Web.</p>
+        <p>HTML5 sémantique • CSS3 natif • JavaScript ES6 • WCAG 2.2 AA</p>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>

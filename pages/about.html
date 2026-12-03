@@ -1,0 +1,252 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>À propos — ERIA AirFresh</title>
+  <meta name="description" content="Découvrez l'histoire fictive, la mission, les valeurs et les engagements botaniques d'ERIA AirFresh.">
+  <link rel="icon" href="../assets/icons/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap">
+  <script>
+    try {
+      const savedTheme = localStorage.getItem('eria-theme');
+      if (savedTheme === 'dark' || (!savedTheme && window.matchMedia('(prefers-color-scheme: dark)').matches)) {
+        document.documentElement.dataset.theme = 'dark';
+      }
+    } catch {
+      /* Ignorer si localStorage est inaccessible */
+    }
+  </script>
+  <link rel="stylesheet" href="../css/main.css">
+  <script type="module" src="../js/main.js"></script>
+</head>
+<body data-page="about" data-base-path="..">
+  <a class="skip-link" href="#main-content">Aller au contenu principal</a>
+  <div id="live-announcer" class="visually-hidden" aria-live="polite" aria-atomic="true"></div>
+
+  <header class="site-header">
+    <div class="container site-header__inner">
+      <a class="site-header__brand" href="../index.html" aria-label="ERIA AirFresh — Accueil">
+        <span class="site-header__logo-mark" aria-hidden="true">
+          <svg class="icon"><use href="../assets/icons/sprite.svg#icon-leaf"></use></svg>
+        </span>
+        <span class="site-header__brand-text">
+          <span class="site-header__brand-name">ERIA AirFresh</span>
+          <span class="site-header__brand-sub">Atelier botanique</span>
+        </span>
+      </a>
+
+      <nav class="site-nav" aria-label="Navigation principale">
+        <div id="primary-navigation" class="site-nav__drawer" data-nav-drawer>
+          <ul class="site-nav__list">
+            <li><a class="site-nav__link" href="../index.html">Accueil</a></li>
+            <li><a class="site-nav__link" href="./products.html">Catalogue</a></li>
+            <li><a class="site-nav__link site-nav__link--active" href="./about.html" aria-current="page">À propos</a></li>
+            <li><a class="site-nav__link" href="./contact.html">Contact</a></li>
+          </ul>
+        </div>
+      </nav>
+
+      <div class="site-header__actions">
+        <a class="icon-btn site-header__fav-link" href="./products.html?favorites=1" aria-label="Voir mes produits favoris">
+          <svg class="icon" aria-hidden="true"><use href="../assets/icons/sprite.svg#icon-heart"></use></svg>
+          <span class="favorites-pill" data-favorites-count>0</span>
+        </a>
+        <button class="icon-btn" type="button" data-theme-toggle aria-pressed="false" aria-label="Activer le mode sombre">
+          <svg class="icon" aria-hidden="true"><use href="../assets/icons/sprite.svg#icon-moon"></use></svg>
+          <span data-theme-label>Sombre</span>
+        </button>
+        <button class="site-nav__toggle" type="button" data-nav-toggle aria-expanded="false" aria-controls="primary-navigation" aria-label="Ouvrir le menu de navigation">
+          <svg class="icon" aria-hidden="true"><use href="../assets/icons/sprite.svg#icon-menu"></use></svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <section class="page-banner">
+      <div class="container page-banner__inner">
+        <span class="eyebrow">Histoire &amp; manifeste</span>
+        <h1>Le calme olfactif comme architecture intérieure</h1>
+        <p class="lead">
+          ERIA AirFresh est née d'une conviction simple : l'air que nous respirons chez nous mérite autant de soin que les matières qui composent nos meubles.
+        </p>
+      </div>
+    </section>
+
+    <section class="section reveal" aria-labelledby="story-origins">
+      <div class="container split-layout">
+        <div class="story__content">
+          <span class="eyebrow">Genèse de la marque</span>
+          <h2 id="story-origins">De l'herbier à l'espace habité</h2>
+          <p>
+            Imaginée par deux passionnées de botanique et de design d'objet, la maison ERIA a d'abord pris forme autour d'une petite table d'essai entre Lyon et la Drôme provençale. L'ambition : remplacer les désodorisants conventionnels, souvent trop envahissants, par des accords justes inspirés des paysages végétaux.
+          </p>
+          <p>
+            Chaque création débute par l'observation d'un moment de la journée : l'humidité fraîche d'une feuille de figuier à l'aube, la chaleur sèche d'une écorce de cèdre en fin d'après-midi ou la douceur d'un drap de lin séché au vent.
+          </p>
+        </div>
+        <div class="story__media">
+          <picture>
+            <source type="image/jpeg" srcset="../assets/images/about-atelier-480w.jpg 480w, ../assets/images/about-atelier-960w.jpg 960w" sizes="(max-width: 64rem) 92vw, 46vw">
+            <img src="../assets/images/about-atelier-960w.jpg" alt="Atelier de formulation ERIA avec flacons d'apothicaire, écorces de cèdre et branches de lavande" width="960" height="720" loading="lazy">
+          </picture>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section--tinted reveal" aria-label="Citation fondatrice">
+      <div class="container container--narrow">
+        <figure class="editorial-quote">
+          <blockquote>
+            « Un parfum d'intérieur réussi ne s'impose jamais : il éclaire la pièce avec discrétion, comme une lumière naturelle qui accompagne le geste. »
+          </blockquote>
+          <figcaption>— Direction artistique, Atelier ERIA AirFresh</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <section class="section reveal" aria-labelledby="values-title">
+      <div class="container">
+        <div class="section__header">
+          <div class="section__title-group">
+            <span class="eyebrow">Mission &amp; principes</span>
+            <h2 id="values-title">Trois piliers guidant chaque création</h2>
+          </div>
+        </div>
+
+        <div class="grid grid--3">
+          <article class="value-card">
+            <span class="value-card__number">01</span>
+            <h3>Justesse botanique</h3>
+            <p>Nous travaillons des palettes olfactives épurées, centrées sur 4 à 6 matières premières lisibles et complémentaires.</p>
+          </article>
+
+          <article class="value-card">
+            <span class="value-card__number">02</span>
+            <h3>Transparence totale</h3>
+            <p>Chaque fiche produit détaille la composition de la base, la provenance des extraits et la durée réelle de diffusion.</p>
+          </article>
+
+          <article class="value-card">
+            <span class="value-card__number">03</span>
+            <h3>Pérennité des objets</h3>
+            <p>Nos flacons en verre teinté et pots en grès sont pensés pour être réemployés, rechargés ou recyclés sans difficulté.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section--tinted reveal" aria-labelledby="commitments-title">
+      <div class="container">
+        <div class="section__header section__header--split">
+          <div class="section__title-group">
+            <span class="eyebrow">Engagements concrets</span>
+            <h2 id="commitments-title">Une charte de formulation exigeante</h2>
+          </div>
+          <a class="btn btn--primary" href="./products.html">Explorer les créations</a>
+        </div>
+
+        <div class="commitments-list">
+          <div class="commitment-item">
+            <span class="commitment-item__icon" aria-hidden="true">
+              <svg class="icon"><use href="../assets/icons/sprite.svg#icon-check"></use></svg>
+            </span>
+            <div class="stack-sm">
+              <h3>Sans gaz propulseurs ni phtalates</h3>
+              <p>Tous nos sprays reposent sur des pompes mécaniques haute précision et un alcool de betterave bio.</p>
+            </div>
+          </div>
+
+          <div class="commitment-item">
+            <span class="commitment-item__icon" aria-hidden="true">
+              <svg class="icon"><use href="../assets/icons/sprite.svg#icon-check"></use></svg>
+            </span>
+            <div class="stack-sm">
+              <h3>Cires végétales européennes</h3>
+              <p>Nos bougies associent soja et colza cultivés sans déforestation et mèches en coton non blanchies.</p>
+            </div>
+          </div>
+
+          <div class="commitment-item">
+            <span class="commitment-item__icon" aria-hidden="true">
+              <svg class="icon"><use href="../assets/icons/sprite.svg#icon-check"></use></svg>
+            </span>
+            <div class="stack-sm">
+              <h3>Emballages minimalistes FSC</h3>
+              <p>Cartons bruts non pelliculés, encres végétales et calages recyclés en fibre moulée.</p>
+            </div>
+          </div>
+
+          <div class="commitment-item">
+            <span class="commitment-item__icon" aria-hidden="true">
+              <svg class="icon"><use href="../assets/icons/sprite.svg#icon-check"></use></svg>
+            </span>
+            <div class="stack-sm">
+              <h3>Fabrication en petites séries</h3>
+              <p>Conditionnement raisonné afin de préserver la vivacité des notes de tête et limiter les invendus.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="site-footer__grid">
+        <div>
+          <a class="site-header__brand" href="../index.html">
+            <span class="site-header__logo-mark" aria-hidden="true">
+              <svg class="icon"><use href="../assets/icons/sprite.svg#icon-leaf"></use></svg>
+            </span>
+            <span class="site-header__brand-text">
+              <span class="site-header__brand-name">ERIA AirFresh</span>
+              <span class="site-header__brand-sub">Atelier botanique</span>
+            </span>
+          </a>
+          <p class="site-footer__brand-desc">
+            Parfums d'intérieur, diffuseurs et brumes botaniques formulés pour une atmosphère sereine et durable.
+          </p>
+        </div>
+
+        <div>
+          <h2 class="site-footer__heading">Navigation</h2>
+          <ul class="site-footer__list">
+            <li><a class="site-footer__link" href="../index.html">Accueil</a></li>
+            <li><a class="site-footer__link" href="./products.html">Catalogue produits</a></li>
+            <li><a class="site-footer__link" href="./about.html">À propos d'ERIA</a></li>
+            <li><a class="site-footer__link" href="./contact.html">Contact</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h2 class="site-footer__heading">Catégories</h2>
+          <ul class="site-footer__list">
+            <li><a class="site-footer__link" href="./products.html?category=diffuseurs">Diffuseurs</a></li>
+            <li><a class="site-footer__link" href="./products.html?category=sprays">Sprays d'ambiance</a></li>
+            <li><a class="site-footer__link" href="./products.html?category=bougies">Bougies botaniques</a></li>
+            <li><a class="site-footer__link" href="./products.html?category=brumes">Brumes de linge</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h2 class="site-footer__heading">Atelier fictif</h2>
+          <ul class="site-footer__list">
+            <li class="site-footer__link">14 Rue des Herbages, 69002 Lyon</li>
+            <li class="site-footer__link">bonjour@eria-airfresh.exemple</li>
+            <li class="site-footer__link">Projet universitaire — Sans vente réelle</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="site-footer__bottom">
+        <p>© 2026 ERIA AirFresh — Marque fictive réalisée dans le cadre d'un projet d'intégration Web.</p>
+        <p>HTML5 sémantique • CSS3 natif • JavaScript ES6 • WCAG 2.2 AA</p>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>

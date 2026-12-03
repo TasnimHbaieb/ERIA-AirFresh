@@ -1,0 +1,180 @@
+/* ==========================================================================
+   Carte produit (BEM + Container Query) — ERIA AirFresh
+   ========================================================================== */
+
+@layer components {
+  .product-card {
+    display: flex;
+    flex-direction: column;
+    inline-size: 100%;
+    background-color: var(--card-background);
+    border: 1px solid var(--card-border);
+    border-radius: var(--radius-md);
+    overflow: hidden;
+    box-shadow: var(--shadow-xs);
+    transition:
+      transform var(--duration-base) var(--ease-botanical),
+      box-shadow var(--duration-base) var(--ease-botanical),
+      border-color var(--duration-base) var(--ease-botanical);
+
+    &:hover {
+      transform: translateY(-4px);
+      box-shadow: var(--shadow-md);
+      border-color: var(--color-border-strong);
+
+      & .product-card__image {
+        transform: scale(1.035);
+      }
+    }
+
+    &.product-card--featured {
+      border-color: var(--color-secondary-soft);
+    }
+  }
+
+  .product-card__media {
+    position: relative;
+    aspect-ratio: 1 / 1;
+    background-color: var(--card-media-bg);
+    overflow: hidden;
+
+    & picture {
+      display: block;
+      inline-size: 100%;
+      block-size: 100%;
+    }
+  }
+
+  .product-card__image {
+    inline-size: 100%;
+    block-size: 100%;
+    object-fit: cover;
+    transition: transform var(--duration-slow) var(--ease-botanical);
+  }
+
+  .product-card__badge {
+    position: absolute;
+    inset-block-start: var(--space-3);
+    inset-inline-start: var(--space-3);
+    z-index: 2;
+  }
+
+  .product-card__favorite {
+    position: absolute;
+    inset-block-start: var(--space-3);
+    inset-inline-end: var(--space-3);
+    z-index: 2;
+    display: grid;
+    place-items: center;
+    inline-size: 2.75rem;
+    block-size: 2.75rem;
+    border-radius: var(--radius-pill);
+    background-color: rgb(252 250 246 / 0.9);
+    color: var(--palette-ink-900);
+    border: 1px solid var(--palette-cream-400);
+    backdrop-filter: blur(6px);
+    transition:
+      transform var(--duration-fast) var(--ease-botanical),
+      background-color var(--duration-fast) var(--ease-botanical),
+      color var(--duration-fast) var(--ease-botanical);
+
+    &:hover {
+      transform: scale(1.06);
+      background-color: var(--palette-cream-100);
+    }
+
+    &.is-favorited {
+      background-color: var(--palette-forest-800);
+      color: var(--palette-cream-100);
+      border-color: var(--palette-forest-800);
+
+      & svg {
+        fill: currentColor;
+      }
+    }
+  }
+
+  .product-card__body {
+    display: flex;
+    flex-direction: column;
+    flex: 1 1 auto;
+    gap: var(--space-2);
+    padding: var(--space-5);
+  }
+
+  .product-card__meta {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: var(--space-2);
+    font-size: var(--text-xs);
+    color: var(--color-text-muted);
+  }
+
+  .product-card__category {
+    font-weight: var(--weight-semibold);
+    letter-spacing: 0.06em;
+    text-transform: uppercase;
+    color: var(--color-accent);
+  }
+
+  .product-card__title {
+    font-family: var(--font-family-serif);
+    font-size: 1.375rem;
+    font-weight: var(--weight-medium);
+    line-height: 1.22;
+    color: var(--color-text-primary);
+  }
+
+  .product-card__title-link {
+    text-decoration: none;
+
+    &:hover {
+      color: var(--color-primary);
+    }
+  }
+
+  .product-card__description {
+    font-size: var(--text-sm);
+    color: var(--color-text-secondary);
+    line-height: 1.5;
+    flex: 1 1 auto;
+  }
+
+  .product-card__footer {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: var(--space-3);
+    margin-block-start: var(--space-3);
+    padding-block-start: var(--space-3);
+    border-block-start: 1px solid var(--color-border);
+  }
+
+  .product-card__price {
+    font-size: var(--text-lg);
+    font-weight: var(--weight-semibold);
+    color: var(--color-text-primary);
+  }
+
+  .product-card__button {
+    flex-shrink: 0;
+  }
+
+  /* ------------------------------------------------------------------------
+     Container Query : passage automatique en carte horizontale lorsque
+     le conteneur .product-card-slot dépasse 28rem (ex. grille 1 colonne large
+     ou mise en avant sur tablette/desktop)
+     ------------------------------------------------------------------------ */
+  @container product-card (min-width: 28rem) {
+    .product-card {
+      display: grid;
+      grid-template-columns: minmax(11.5rem, 40%) 1fr;
+    }
+
+    .product-card__media {
+      aspect-ratio: auto;
+      min-block-size: 100%;
+    }
+  }
+}

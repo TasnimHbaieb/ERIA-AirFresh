@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" width="800" height="800" role="img" aria-label="Coffret Découverte Herbarium">
+  <defs>
+    <radialGradient id="bg5" cx="45%" cy="35%" r="70%">
+      <stop offset="0%" stop-color="#FCFAF6"/>
+      <stop offset="100%" stop-color="#EAE1D2"/>
+    </radialGradient>
+  </defs>
+  <rect width="800" height="800" fill="url(#bg5)"/>
+  <ellipse cx="400" cy="645" rx="260" ry="26" fill="#282824" opacity="0.1"/>
+  <!-- Coffret ouvert -->
+  <rect x="155" y="235" width="490" height="390" rx="14" fill="#DFD5C5" stroke="#CBBFA9" stroke-width="3"/>
+  <rect x="178" y="260" width="444" height="340" rx="8" fill="#F5F0E8"/>
+  <!-- 3 flacons nomades -->
+  <g>
+    <rect x="215" y="340" width="96" height="225" rx="12" fill="#87917A" opacity="0.88"/>
+    <rect x="241" y="292" width="44" height="48" rx="4" fill="#343D32"/>
+    <rect x="229" y="395" width="68" height="92" rx="2" fill="#FCFAF6"/>
+    <text x="263" y="442" text-anchor="middle" font-family="Georgia, serif" font-size="14" letter-spacing="2" fill="#282824">ERIA</text>
+  </g>
+  <g>
+    <rect x="352" y="340" width="96" height="225" rx="12" fill="#8B715D" opacity="0.9"/>
+    <rect x="378" y="292" width="44" height="48" rx="4" fill="#343D32"/>
+    <rect x="366" y="395" width="68" height="92" rx="2" fill="#FCFAF6"/>
+    <text x="400" y="442" text-anchor="middle" font-family="Georgia, serif" font-size="14" letter-spacing="2" fill="#282824">ERIA</text>
+  </g>
+  <g>
+    <rect x="489" y="340" width="96" height="225" rx="12" fill="#D5DCCD"/>
+    <rect x="515" y="292" width="44" height="48" rx="4" fill="#343D32"/>
+    <rect x="503" y="395" width="68" height="92" rx="2" fill="#FCFAF6"/>
+    <text x="537" y="442" text-anchor="middle" font-family="Georgia, serif" font-size="14" letter-spacing="2" fill="#282824">ERIA</text>
+  </g>
+  <text x="400" y="200" text-anchor="middle" font-family="Georgia, serif" font-size="22" letter-spacing="5" fill="#343D32">HERBARIUM</text>
+</svg>

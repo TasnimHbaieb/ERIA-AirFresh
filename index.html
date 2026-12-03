@@ -1,0 +1,434 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ERIA AirFresh — Parfums d'intérieur &amp; souffle botanique</title>
+  <meta name="description" content="Découvrez ERIA AirFresh : diffuseurs de parfum, sprays d'ambiance, bougies botaniques et brumes de linge formulés pour une atmosphère saine et raffinée.">
+  <link rel="icon" href="./assets/icons/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap">
+  <script>
+    try {
+      const savedTheme = localStorage.getItem('eria-theme');
+      if (savedTheme === 'dark' || (!savedTheme && window.matchMedia('(prefers-color-scheme: dark)').matches)) {
+        document.documentElement.dataset.theme = 'dark';
+      }
+    } catch {
+      /* Ignorer si localStorage est inaccessible */
+    }
+  </script>
+  <link rel="stylesheet" href="./css/main.css">
+  <script type="module" src="./js/main.js"></script>
+</head>
+<body data-page="home" data-base-path=".">
+  <a class="skip-link" href="#main-content">Aller au contenu principal</a>
+  <div id="live-announcer" class="visually-hidden" aria-live="polite" aria-atomic="true"></div>
+
+  <header class="site-header">
+    <div class="container site-header__inner">
+      <a class="site-header__brand" href="./index.html" aria-label="ERIA AirFresh — Accueil">
+        <span class="site-header__logo-mark" aria-hidden="true">
+          <svg class="icon"><use href="./assets/icons/sprite.svg#icon-leaf"></use></svg>
+        </span>
+        <span class="site-header__brand-text">
+          <span class="site-header__brand-name">ERIA AirFresh</span>
+          <span class="site-header__brand-sub">Atelier botanique</span>
+        </span>
+      </a>
+
+      <nav class="site-nav" aria-label="Navigation principale">
+        <div id="primary-navigation" class="site-nav__drawer" data-nav-drawer>
+          <ul class="site-nav__list">
+            <li><a class="site-nav__link site-nav__link--active" href="./index.html" aria-current="page">Accueil</a></li>
+            <li><a class="site-nav__link" href="./pages/products.html">Catalogue</a></li>
+            <li><a class="site-nav__link" href="./pages/about.html">À propos</a></li>
+            <li><a class="site-nav__link" href="./pages/contact.html">Contact</a></li>
+          </ul>
+        </div>
+      </nav>
+
+      <div class="site-header__actions">
+        <a class="icon-btn site-header__fav-link" href="./pages/products.html?favorites=1" aria-label="Voir mes produits favoris">
+          <svg class="icon" aria-hidden="true"><use href="./assets/icons/sprite.svg#icon-heart"></use></svg>
+          <span class="favorites-pill" data-favorites-count>0</span>
+        </a>
+        <button class="icon-btn" type="button" data-theme-toggle aria-pressed="false" aria-label="Activer le mode sombre">
+          <svg class="icon" aria-hidden="true"><use href="./assets/icons/sprite.svg#icon-moon"></use></svg>
+          <span data-theme-label>Sombre</span>
+        </button>
+        <button class="site-nav__toggle" type="button" data-nav-toggle aria-expanded="false" aria-controls="primary-navigation" aria-label="Ouvrir le menu de navigation">
+          <svg class="icon" aria-hidden="true"><use href="./assets/icons/sprite.svg#icon-menu"></use></svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <section class="hero">
+      <div class="container hero__grid">
+        <div class="hero__content">
+          <span class="eyebrow">Haute parfumerie d'intérieur</span>
+          <h1 class="hero__title">L'art du souffle botanique</h1>
+          <p class="lead">
+            ERIA AirFresh compose des parfums d'intérieur, diffuseurs et brumes d'ambiance pensés pour apaiser vos espaces de vie avec justesse, sans artifice synthétique.
+          </p>
+          <div class="hero__actions">
+            <a class="btn btn--primary" href="./pages/products.html">
+              <span>Découvrir la collection</span>
+              <svg class="icon" aria-hidden="true"><use href="./assets/icons/sprite.svg#icon-arrow-right"></use></svg>
+            </a>
+            <a class="btn btn--secondary" href="./pages/about.html">Notre savoir-faire</a>
+          </div>
+          <div class="hero__stats" aria-label="Engagements clés de la marque">
+            <div class="hero__stat">
+              <span class="hero__stat-value">96 %</span>
+              <span class="hero__stat-label">d'origine naturelle</span>
+            </div>
+            <div class="hero__stat">
+              <span class="hero__stat-value">0 %</span>
+              <span class="hero__stat-label">phtalates &amp; aérosols</span>
+            </div>
+            <div class="hero__stat">
+              <span class="hero__stat-value">100 %</span>
+              <span class="hero__stat-label">flacons recyclables</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="hero__media">
+          <picture>
+            <source type="image/jpeg" srcset="./assets/images/hero-atelier-640w.jpg 640w, ./assets/images/hero-atelier-1200w.jpg 1200w" sizes="(max-width: 60rem) 94vw, 50vw">
+            <img src="./assets/images/hero-atelier-1200w.jpg" alt="Salon lumineux aux rideaux de lin avec un diffuseur en grès vert sauge posé sur une table en travertin" width="1200" height="675" decoding="async" fetchpriority="high">
+          </picture>
+        </div>
+      </div>
+    </section>
+
+    <section class="section reveal" aria-labelledby="categories-title">
+      <div class="container">
+        <div class="section__header section__header--split">
+          <div class="section__title-group">
+            <span class="eyebrow">Univers olfactifs</span>
+            <h2 id="categories-title">Quatre rituels pour parfumer votre maison</h2>
+          </div>
+          <a class="btn btn--ghost" href="./pages/products.html">Voir tout le catalogue</a>
+        </div>
+
+        <div class="grid grid--4">
+          <a class="category-card" href="./pages/products.html?category=diffuseurs">
+            <div class="stack-sm">
+              <span class="category-card__icon" aria-hidden="true">
+                <svg class="icon"><use href="./assets/icons/sprite.svg#icon-drop"></use></svg>
+              </span>
+              <h3 class="category-card__title">Diffuseurs</h3>
+              <p class="category-card__desc">Diffusion lente par capillarité en rotin ou brume ultrasonique à froid.</p>
+            </div>
+            <span class="category-card__cta">
+              Explorer
+              <svg class="icon" aria-hidden="true"><use href="./assets/icons/sprite.svg#icon-arrow-right"></use></svg>
+            </span>
+          </a>
+
+          <a class="category-card" href="./pages/products.html?category=sprays">
+            <div class="stack-sm">
+              <span class="category-card__icon" aria-hidden="true">
+                <svg class="icon"><use href="./assets/icons/sprite.svg#icon-sparkles"></use></svg>
+              </span>
+              <h3 class="category-card__title">Sprays d'ambiance</h3>
+              <p class="category-card__desc">Vaporisation fine à l'alcool végétal pour renouveler l'atmosphère en un geste.</p>
+            </div>
+            <span class="category-card__cta">
+              Explorer
+              <svg class="icon" aria-hidden="true"><use href="./assets/icons/sprite.svg#icon-arrow-right"></use></svg>
+            </span>
+          </a>
+
+          <a class="category-card" href="./pages/products.html?category=bougies">
+            <div class="stack-sm">
+              <span class="category-card__icon" aria-hidden="true">
+                <svg class="icon"><use href="./assets/icons/sprite.svg#icon-sun"></use></svg>
+              </span>
+              <h3 class="category-card__title">Bougies botaniques</h3>
+              <p class="category-card__desc">Cire de soja et colza coulée à la main dans des contenants réutilisables.</p>
+            </div>
+            <span class="category-card__cta">
+              Explorer
+              <svg class="icon" aria-hidden="true"><use href="./assets/icons/sprite.svg#icon-arrow-right"></use></svg>
+            </span>
+          </a>
+
+          <a class="category-card" href="./pages/products.html?category=brumes">
+            <div class="stack-sm">
+              <span class="category-card__icon" aria-hidden="true">
+                <svg class="icon"><use href="./assets/icons/sprite.svg#icon-leaf"></use></svg>
+              </span>
+              <h3 class="category-card__title">Brumes de linge</h3>
+              <p class="category-card__desc">Voiles délicats pour textiles, rideaux et oreillers sans agents tachants.</p>
+            </div>
+            <span class="category-card__cta">
+              Explorer
+              <svg class="icon" aria-hidden="true"><use href="./assets/icons/sprite.svg#icon-arrow-right"></use></svg>
+            </span>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section--tinted reveal" aria-labelledby="popular-title">
+      <div class="container">
+        <div class="section__header section__header--split">
+          <div class="section__title-group">
+            <span class="eyebrow">Sélection de saison</span>
+            <h2 id="popular-title">Créations populaires</h2>
+          </div>
+          <a class="btn btn--secondary" href="./pages/products.html">Tous les produits</a>
+        </div>
+
+        <div class="grid grid--4" data-featured-products>
+          <!-- Contenu statique de repli si JavaScript est désactivé -->
+          <div class="product-card-slot">
+            <article class="product-card product-card--featured">
+              <div class="product-card__media">
+                <picture>
+                  <source type="image/jpeg" srcset="./assets/images/diff-bois-cedre-400w.jpg 400w, ./assets/images/diff-bois-cedre-800w.jpg 800w" sizes="(max-width: 40rem) 92vw, 22rem">
+                  <img class="product-card__image" src="./assets/images/diff-bois-cedre-800w.jpg" alt="Flacon diffuseur en verre ambré Cèdre et Sauge Blanche" width="800" height="800" loading="lazy">
+                </picture>
+                <span class="badge badge--accent product-card__badge">Best-seller</span>
+              </div>
+              <div class="product-card__body">
+                <div class="product-card__meta">
+                  <span class="product-card__category">Diffuseurs</span>
+                  <span>200 ml</span>
+                </div>
+                <h3 class="product-card__title">
+                  <a class="product-card__title-link" href="./pages/product-detail.html?id=diff-bois-cedre">Diffuseur Cèdre &amp; Sauge Blanche</a>
+                </h3>
+                <p class="product-card__description">Un équilibre boisé et aromatique qui ancre votre salon dans une sérénité durable.</p>
+                <div class="product-card__footer">
+                  <span class="product-card__price">48 €</span>
+                  <a class="btn btn--secondary btn--sm product-card__button" href="./pages/product-detail.html?id=diff-bois-cedre">Découvrir</a>
+                </div>
+              </div>
+            </article>
+          </div>
+
+          <div class="product-card-slot">
+            <article class="product-card product-card--featured">
+              <div class="product-card__media">
+                <picture>
+                  <source type="image/jpeg" srcset="./assets/images/spray-figuier-sauvage-400w.jpg 400w, ./assets/images/spray-figuier-sauvage-800w.jpg 800w" sizes="(max-width: 40rem) 92vw, 22rem">
+                  <img class="product-card__image" src="./assets/images/spray-figuier-sauvage-800w.jpg" alt="Flacon spray en verre dépoli vert sauge Figuier Sauvage" width="800" height="800" loading="lazy">
+                </picture>
+                <span class="badge badge--accent product-card__badge">Coup de cœur</span>
+              </div>
+              <div class="product-card__body">
+                <div class="product-card__meta">
+                  <span class="product-card__category">Sprays d'ambiance</span>
+                  <span>100 ml</span>
+                </div>
+                <h3 class="product-card__title">
+                  <a class="product-card__title-link" href="./pages/product-detail.html?id=spray-figuier-sauvage">Spray d'Ambiance Figuier Sauvage</a>
+                </h3>
+                <p class="product-card__description">La fraîcheur verte des feuilles de figuier froissées sous le soleil d'été.</p>
+                <div class="product-card__footer">
+                  <span class="product-card__price">32 €</span>
+                  <a class="btn btn--secondary btn--sm product-card__button" href="./pages/product-detail.html?id=spray-figuier-sauvage">Découvrir</a>
+                </div>
+              </div>
+            </article>
+          </div>
+
+          <div class="product-card-slot">
+            <article class="product-card product-card--featured">
+              <div class="product-card__media">
+                <picture>
+                  <img class="product-card__image" src="./assets/images/bougie-terre-ambre.svg" alt="Bougie en pot de grès brun Terre d'Ambre" width="800" height="800" loading="lazy">
+                </picture>
+                <span class="badge badge--accent product-card__badge">Édition atelier</span>
+              </div>
+              <div class="product-card__body">
+                <div class="product-card__meta">
+                  <span class="product-card__category">Bougies botaniques</span>
+                  <span>190 g</span>
+                </div>
+                <h3 class="product-card__title">
+                  <a class="product-card__title-link" href="./pages/product-detail.html?id=bougie-terre-ambre">Bougie Botanique Terre d'Ambre</a>
+                </h3>
+                <p class="product-card__description">Une chaleur résineuse et feutrée dans un pot en grès brut réutilisable.</p>
+                <div class="product-card__footer">
+                  <span class="product-card__price">39 €</span>
+                  <a class="btn btn--secondary btn--sm product-card__button" href="./pages/product-detail.html?id=bougie-terre-ambre">Découvrir</a>
+                </div>
+              </div>
+            </article>
+          </div>
+
+          <div class="product-card-slot">
+            <article class="product-card product-card--featured">
+              <div class="product-card__media">
+                <picture>
+                  <source type="image/jpeg" srcset="./assets/images/brume-lin-lavande-400w.jpg 400w, ./assets/images/brume-lin-lavande-800w.jpg 800w" sizes="(max-width: 40rem) 92vw, 22rem">
+                  <img class="product-card__image" src="./assets/images/brume-lin-lavande-800w.jpg" alt="Flacon brume de linge Lin et Lavande Fine sur lin beige" width="800" height="800" loading="lazy">
+                </picture>
+                <span class="badge badge--accent product-card__badge">Essentiel nuit</span>
+              </div>
+              <div class="product-card__body">
+                <div class="product-card__meta">
+                  <span class="product-card__category">Brumes de linge</span>
+                  <span>150 ml</span>
+                </div>
+                <h3 class="product-card__title">
+                  <a class="product-card__title-link" href="./pages/product-detail.html?id=brume-lin-lavande">Brume de Linge Lin &amp; Lavande Fine</a>
+                </h3>
+                <p class="product-card__description">Un voile léger pour draps, rideaux et coussins, pensé pour le repos.</p>
+                <div class="product-card__footer">
+                  <span class="product-card__price">28 €</span>
+                  <a class="btn btn--secondary btn--sm product-card__button" href="./pages/product-detail.html?id=brume-lin-lavande">Découvrir</a>
+                </div>
+              </div>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section reveal" aria-labelledby="benefits-title">
+      <div class="container">
+        <div class="section__header">
+          <div class="section__title-group">
+            <span class="eyebrow">Formulation responsable</span>
+            <h2 id="benefits-title">Pourquoi choisir ERIA AirFresh</h2>
+          </div>
+        </div>
+
+        <div class="grid grid--3">
+          <article class="benefit-card">
+            <span class="benefit-card__icon" aria-hidden="true">
+              <svg class="icon"><use href="./assets/icons/sprite.svg#icon-leaf"></use></svg>
+            </span>
+            <h3>Extraits botaniques tracés</h3>
+            <p>Chaque composition privilégie les huiles essentielles distillées à la vapeur et les absolues végétales sans colorant ni CMR.</p>
+          </article>
+
+          <article class="benefit-card">
+            <span class="benefit-card__icon" aria-hidden="true">
+              <svg class="icon"><use href="./assets/icons/sprite.svg#icon-drop"></use></svg>
+            </span>
+            <h3>Diffusion maîtrisée</h3>
+            <p>Nos bases végétales assurent une libération régulière et équilibrée, pour habiter la pièce sans jamais saturer l'air.</p>
+          </article>
+
+          <article class="benefit-card">
+            <span class="benefit-card__icon" aria-hidden="true">
+              <svg class="icon"><use href="./assets/icons/sprite.svg#icon-recycle"></use></svg>
+            </span>
+            <h3>Contenants durables</h3>
+            <p>Verre teinté recyclable, grès artisanal réutilisable et étuis certifiés FSC pensés pour prolonger la vie de chaque objet.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section--tinted reveal" aria-labelledby="story-title">
+      <div class="container split-layout">
+        <div class="story__media">
+          <picture>
+            <source type="image/jpeg" srcset="./assets/images/about-atelier-480w.jpg 480w, ./assets/images/about-atelier-960w.jpg 960w" sizes="(max-width: 64rem) 92vw, 46vw">
+            <img src="./assets/images/about-atelier-960w.jpg" alt="Établi en chêne clair de l'atelier ERIA avec flacons ambrés, feuilles de sauge, lavande et écorces de cèdre" width="960" height="720" loading="lazy">
+          </picture>
+        </div>
+        <div class="story__content">
+          <span class="eyebrow">L'atelier ERIA</span>
+          <h2 id="story-title">Une maison née du dialogue entre botanique et architecture</h2>
+          <p>
+            Fondée comme un laboratoire sensoriel indépendant, ERIA AirFresh imagine chaque parfum comme une matière silencieuse qui accompagne la lumière d'une pièce, du matin minéral jusqu'au calme du soir.
+          </p>
+          <p>
+            Nos formulations sont assemblées en petites séries pour garantir fraîcheur, transparence et respect de l'air intérieur.
+          </p>
+          <a class="btn btn--secondary" href="./pages/about.html">Lire notre histoire</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="section reveal" aria-labelledby="newsletter-title">
+      <div class="container">
+        <div class="newsletter-box">
+          <div class="stack-sm">
+            <span class="eyebrow">Carnets botaniques</span>
+            <h2 id="newsletter-title">Recevez nos éditions saisonnières</h2>
+            <p>Une lettre mensuelle dédiée aux rituels olfactifs, aux nouvelles créations de l'atelier et à l'entretien naturel de votre intérieur.</p>
+          </div>
+
+          <form id="newsletter-form" class="newsletter-box__form" action="#" method="post">
+            <label class="form__label" for="newsletter-email">Votre adresse e-mail <span class="form__required" aria-hidden="true">*</span></label>
+            <div class="newsletter-box__row">
+              <input id="newsletter-email" class="form__control" type="email" name="email" autocomplete="email" placeholder="camille.laurent@exemple.fr" required aria-describedby="newsletter-email-error">
+              <button class="btn btn--primary" type="submit">S'inscrire</button>
+            </div>
+            <p id="newsletter-email-error" class="form__error" role="alert"></p>
+            <div id="newsletter-status" class="form__status" role="status" aria-live="polite"></div>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="site-footer__grid">
+        <div>
+          <a class="site-header__brand" href="./index.html">
+            <span class="site-header__logo-mark" aria-hidden="true">
+              <svg class="icon"><use href="./assets/icons/sprite.svg#icon-leaf"></use></svg>
+            </span>
+            <span class="site-header__brand-text">
+              <span class="site-header__brand-name">ERIA AirFresh</span>
+              <span class="site-header__brand-sub">Atelier botanique</span>
+            </span>
+          </a>
+          <p class="site-footer__brand-desc">
+            Parfums d'intérieur, diffuseurs et brumes botaniques formulés pour une atmosphère sereine et durable.
+          </p>
+        </div>
+
+        <div>
+          <h2 class="site-footer__heading">Navigation</h2>
+          <ul class="site-footer__list">
+            <li><a class="site-footer__link" href="./index.html">Accueil</a></li>
+            <li><a class="site-footer__link" href="./pages/products.html">Catalogue produits</a></li>
+            <li><a class="site-footer__link" href="./pages/about.html">À propos d'ERIA</a></li>
+            <li><a class="site-footer__link" href="./pages/contact.html">Contact</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h2 class="site-footer__heading">Catégories</h2>
+          <ul class="site-footer__list">
+            <li><a class="site-footer__link" href="./pages/products.html?category=diffuseurs">Diffuseurs</a></li>
+            <li><a class="site-footer__link" href="./pages/products.html?category=sprays">Sprays d'ambiance</a></li>
+            <li><a class="site-footer__link" href="./pages/products.html?category=bougies">Bougies botaniques</a></li>
+            <li><a class="site-footer__link" href="./pages/products.html?category=brumes">Brumes de linge</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h2 class="site-footer__heading">Atelier fictif</h2>
+          <ul class="site-footer__list">
+            <li class="site-footer__link">14 Rue des Herbages, 69002 Lyon</li>
+            <li class="site-footer__link">bonjour@eria-airfresh.exemple</li>
+            <li class="site-footer__link">Projet universitaire — Sans vente réelle</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="site-footer__bottom">
+        <p>© 2026 ERIA AirFresh — Marque fictive réalisée dans le cadre d'un projet d'intégration Web.</p>
+        <p>HTML5 sémantique • CSS3 natif • JavaScript ES6 • WCAG 2.2 AA</p>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>

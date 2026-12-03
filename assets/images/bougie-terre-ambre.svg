@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" width="800" height="800" role="img" aria-label="Bougie Botanique Terre d'Ambre">
+  <defs>
+    <radialGradient id="bg1" cx="45%" cy="35%" r="70%">
+      <stop offset="0%" stop-color="#FCFAF6"/>
+      <stop offset="100%" stop-color="#ECE3D5"/>
+    </radialGradient>
+    <linearGradient id="pot1" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#765B48"/>
+      <stop offset="35%" stop-color="#8B715D"/>
+      <stop offset="100%" stop-color="#5E4737"/>
+    </linearGradient>
+    <linearGradient id="flame1" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#FFF5D6"/>
+      <stop offset="60%" stop-color="#E5A84B"/>
+      <stop offset="100%" stop-color="#C6742B"/>
+    </linearGradient>
+    <radialGradient id="glow1" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#F7CF7E" stop-opacity="0.45"/>
+      <stop offset="100%" stop-color="#F7CF7E" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="800" height="800" fill="url(#bg1)"/>
+  <ellipse cx="400" cy="642" rx="185" ry="26" fill="#282824" opacity="0.1"/>
+  <rect x="210" y="592" width="380" height="46" rx="6" fill="#DFD5C5"/>
+  <rect x="210" y="592" width="380" height="8" rx="3" fill="#EBE3D5"/>
+  <circle cx="400" cy="285" r="95" fill="url(#glow1)"/>
+  <rect x="275" y="348" width="250" height="248" rx="16" fill="url(#pot1)"/>
+  <ellipse cx="400" cy="348" rx="125" ry="20" fill="#6D5341"/>
+  <ellipse cx="400" cy="348" rx="112" ry="15" fill="#F4EDE0"/>
+  <rect x="397" y="314" width="6" height="34" rx="3" fill="#3D342D"/>
+  <path d="M400 256 C418 286 420 310 400 322 C380 310 382 286 400 256Z" fill="url(#flame1)"/>
+  <rect x="330" y="425" width="140" height="92" rx="3" fill="#FCFAF6" opacity="0.92"/>
+  <text x="400" y="466" text-anchor="middle" font-family="Georgia, serif" font-size="22" letter-spacing="4" fill="#282824">ERIA</text>
+  <text x="400" y="492" text-anchor="middle" font-family="sans-serif" font-size="11" letter-spacing="2" fill="#67675E">TERRE D'AMBRE</text>
+  <polygon points="560,578 585,552 612,566 602,592 568,592" fill="#B67638" opacity="0.9"/>
+  <polygon points="595,585 616,568 632,584 618,596" fill="#D0924E" opacity="0.88"/>
+</svg>

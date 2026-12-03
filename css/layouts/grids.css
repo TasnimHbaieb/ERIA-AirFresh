@@ -1,0 +1,67 @@
+/* ==========================================================================
+   Grilles CSS responsives — ERIA AirFresh
+   ========================================================================== */
+
+@layer layout {
+  .grid {
+    display: grid;
+    gap: clamp(var(--space-5), 2.5vw, var(--space-8));
+
+    &.grid--2 {
+      grid-template-columns: 1fr;
+
+      @media (min-width: 48rem) {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+      }
+    }
+
+    &.grid--3 {
+      grid-template-columns: 1fr;
+
+      @media (min-width: 40rem) {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+      }
+
+      @media (min-width: 64rem) {
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+      }
+    }
+
+    &.grid--4 {
+      grid-template-columns: 1fr;
+
+      @media (min-width: 36rem) {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+      }
+
+      @media (min-width: 64rem) {
+        grid-template-columns: repeat(4, minmax(0, 1fr));
+      }
+    }
+
+    &.grid--catalog {
+      grid-template-columns: repeat(auto-fill, minmax(min(100%, 17.5rem), 1fr));
+    }
+  }
+
+  .split-layout {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: clamp(var(--space-8), 5vw, var(--space-16));
+    align-items: center;
+
+    @media (min-width: 64rem) {
+      grid-template-columns: minmax(0, 1.05fr) minmax(0, 0.95fr);
+    }
+
+    &.split-layout--reversed {
+      @media (min-width: 64rem) {
+        grid-template-columns: minmax(0, 0.95fr) minmax(0, 1.05fr);
+
+        & > :first-child {
+          order: 2;
+        }
+      }
+    }
+  }
+}

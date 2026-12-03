@@ -1,0 +1,229 @@
+/* ==========================================================================
+   Design Tokens — ERIA AirFresh
+   Niveau 1 : Tokens fondamentaux (valeurs brutes du système)
+   Niveau 2 : Tokens sémantiques (usage dans les composants & thèmes)
+   ========================================================================== */
+
+@layer tokens {
+  :root {
+    /* ----------------------------------------------------------------------
+       Niveau 1 : Tokens fondamentaux
+       ---------------------------------------------------------------------- */
+
+    /* Couleurs de marque & neutres */
+    --palette-cream-100: #fcfaf6;
+    --palette-cream-200: #f5f0e8;
+    --palette-cream-300: #ebe3d5;
+    --palette-cream-400: #d9cebc;
+
+    --palette-sage-100: #eef1eb;
+    --palette-sage-200: #dce2d6;
+    --palette-sage-400: #87917a;
+    --palette-sage-600: #55604a;
+    --palette-sage-700: #424c39;
+
+    --palette-forest-800: #343d32;
+    --palette-forest-900: #232a21;
+    --palette-forest-950: #171c16;
+
+    --palette-amber-400: #a68973;
+    --palette-amber-500: #8b715d;
+    --palette-amber-700: #665140;
+
+    --palette-ink-900: #282824;
+    --palette-ink-700: #4c4c45;
+    --palette-ink-500: #67675e;
+    --palette-ink-300: #a7a69b;
+
+    --palette-danger-light: #b83b32;
+    --palette-danger-dark: #f28b82;
+    --palette-success-light: #355e3b;
+    --palette-success-dark: #8ec996;
+
+    /* Typographies */
+    --font-family-serif: 'Cormorant Garamond', Georgia, 'Times New Roman', serif;
+    --font-family-sans: 'Plus Jakarta Sans', system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
+
+    /* Échelle typographique fluide */
+    --text-xs: 0.75rem;
+    --text-sm: 0.875rem;
+    --text-base: 1rem;
+    --text-lg: 1.125rem;
+    --text-xl: clamp(1.25rem, 1.1rem + 0.6vw, 1.5rem);
+    --text-2xl: clamp(1.5rem, 1.25rem + 1.1vw, 2.125rem);
+    --text-3xl: clamp(1.875rem, 1.45rem + 1.8vw, 2.875rem);
+    --text-display: clamp(2.375rem, 1.7rem + 2.8vw, 4rem);
+
+    /* Graisses & interlignages */
+    --weight-regular: 400;
+    --weight-medium: 500;
+    --weight-semibold: 600;
+    --weight-bold: 700;
+
+    --leading-tight: 1.12;
+    --leading-snug: 1.3;
+    --leading-normal: 1.6;
+    --leading-relaxed: 1.75;
+
+    /* Espacements (échelle 4px/8px) */
+    --space-1: 0.25rem;
+    --space-2: 0.5rem;
+    --space-3: 0.75rem;
+    --space-4: 1rem;
+    --space-5: 1.25rem;
+    --space-6: 1.5rem;
+    --space-8: 2rem;
+    --space-10: 2.5rem;
+    --space-12: 3rem;
+    --space-16: 4rem;
+    --space-20: 5rem;
+    --space-24: 6rem;
+
+    /* Rayons */
+    --radius-xs: 0.25rem;
+    --radius-sm: 0.5rem;
+    --radius-md: 0.875rem;
+    --radius-lg: 1.375rem;
+    --radius-pill: 9999px;
+
+    /* Ombres */
+    --shadow-xs: 0 1px 2px rgb(35 42 33 / 0.05);
+    --shadow-sm: 0 4px 14px rgb(35 42 33 / 0.06);
+    --shadow-md: 0 12px 32px rgb(35 42 33 / 0.09);
+    --shadow-lg: 0 22px 48px rgb(35 42 33 / 0.14);
+
+    /* Transitions */
+    --duration-fast: 160ms;
+    --duration-base: 260ms;
+    --duration-slow: 450ms;
+    --ease-botanical: cubic-bezier(0.22, 1, 0.36, 1);
+
+    /* Dimensions de mise en page */
+    --container-max: 78rem;
+    --container-narrow: 54rem;
+    --header-height: 4.75rem;
+
+    /* ----------------------------------------------------------------------
+       Niveau 2 : Tokens sémantiques — Thème clair (par défaut)
+       ---------------------------------------------------------------------- */
+    --color-background: var(--palette-cream-100);
+    --color-background-alt: var(--palette-cream-200);
+    --color-surface: #ffffff;
+    --color-surface-muted: var(--palette-cream-200);
+    --color-surface-sage: var(--palette-sage-100);
+
+    --color-text-primary: var(--palette-ink-900);
+    --color-text-secondary: var(--palette-ink-700);
+    --color-text-muted: var(--palette-ink-500);
+    --color-text-inverse: var(--palette-cream-100);
+
+    --color-primary: var(--palette-forest-800);
+    --color-primary-hover: var(--palette-forest-900);
+    --color-on-primary: var(--palette-cream-100);
+
+    --color-secondary: var(--palette-sage-600);
+    --color-secondary-soft: var(--palette-sage-400);
+    --color-accent: var(--palette-amber-700);
+    --color-accent-warm: var(--palette-amber-500);
+
+    --color-border: var(--palette-cream-300);
+    --color-border-strong: var(--palette-cream-400);
+    --color-focus-ring: var(--palette-forest-800);
+
+    --color-danger: var(--palette-danger-light);
+    --color-success: var(--palette-success-light);
+
+    /* Tokens composants */
+    --header-background: rgb(252 250 246 / 0.92);
+    --header-border: var(--color-border);
+
+    --button-background: var(--color-primary);
+    --button-background-hover: var(--color-primary-hover);
+    --button-text: var(--color-on-primary);
+
+    --button-secondary-bg: transparent;
+    --button-secondary-bg-hover: var(--palette-sage-100);
+    --button-secondary-text: var(--color-primary);
+    --button-secondary-border: var(--color-primary);
+
+    --card-background: var(--color-surface);
+    --card-border: var(--color-border);
+    --card-media-bg: var(--palette-cream-200);
+
+    --badge-background: var(--palette-sage-100);
+    --badge-text: var(--palette-forest-800);
+    --badge-accent-bg: var(--palette-forest-800);
+    --badge-accent-text: var(--palette-cream-100);
+
+    --input-background: var(--color-surface);
+    --input-border: var(--palette-cream-400);
+    --input-text: var(--color-text-primary);
+    --input-placeholder: var(--palette-ink-500);
+
+    color-scheme: light;
+  }
+
+  /* ------------------------------------------------------------------------
+     Niveau 2 : Surcharges sémantiques — Thème sombre
+     ------------------------------------------------------------------------ */
+  :root[data-theme='dark'] {
+    --color-background: var(--palette-forest-950);
+    --color-background-alt: #1e241c;
+    --color-surface: var(--palette-forest-900);
+    --color-surface-muted: #293127;
+    --color-surface-sage: #2b3529;
+
+    --color-text-primary: #f2ede4;
+    --color-text-secondary: #d4cfc5;
+    --color-text-muted: #b0ab9f;
+    --color-text-inverse: var(--palette-forest-950);
+
+    --color-primary: #b9c5ab;
+    --color-primary-hover: #d1dbc5;
+    --color-on-primary: var(--palette-forest-950);
+
+    --color-secondary: #a2b093;
+    --color-secondary-soft: #87917a;
+    --color-accent: #d4b89f;
+    --color-accent-warm: #c09e82;
+
+    --color-border: #374134;
+    --color-border-strong: #4e5b4a;
+    --color-focus-ring: #d1dbc5;
+
+    --color-danger: var(--palette-danger-dark);
+    --color-success: var(--palette-success-dark);
+
+    --header-background: rgb(23 28 22 / 0.92);
+    --header-border: var(--color-border);
+
+    --button-background: var(--color-primary);
+    --button-background-hover: var(--color-primary-hover);
+    --button-text: var(--color-on-primary);
+
+    --button-secondary-bg: transparent;
+    --button-secondary-bg-hover: #2d362b;
+    --button-secondary-text: var(--color-text-primary);
+    --button-secondary-border: var(--color-border-strong);
+
+    --card-background: var(--color-surface);
+    --card-border: var(--color-border);
+    --card-media-bg: #2a3228;
+
+    --badge-background: #303b2e;
+    --badge-text: #e3ebda;
+    --badge-accent-bg: #b9c5ab;
+    --badge-accent-text: var(--palette-forest-950);
+
+    --input-background: #1b2119;
+    --input-border: var(--color-border-strong);
+    --input-text: var(--color-text-primary);
+    --input-placeholder: #9f9a8e;
+
+    --shadow-sm: 0 4px 16px rgb(0 0 0 / 0.28);
+    --shadow-md: 0 12px 32px rgb(0 0 0 / 0.38);
+    --shadow-lg: 0 22px 48px rgb(0 0 0 / 0.48);
+
+    color-scheme: dark;
+  }
+}

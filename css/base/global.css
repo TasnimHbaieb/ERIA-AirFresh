@@ -1,0 +1,105 @@
+/* ==========================================================================
+   Styles globaux & accessibilité de base — ERIA AirFresh
+   ========================================================================== */
+
+@layer base {
+  html,
+  body {
+    overflow-x: clip;
+  }
+
+  body {
+    display: flex;
+    flex-direction: column;
+    transition:
+      background-color var(--duration-base) var(--ease-botanical),
+      color var(--duration-base) var(--ease-botanical);
+  }
+
+  main {
+    flex: 1 0 auto;
+  }
+
+  /* Lien d'évitement accessible au clavier */
+  .skip-link {
+    position: absolute;
+    inset-block-start: -100%;
+    inset-inline-start: var(--space-4);
+    z-index: 1000;
+    padding: var(--space-3) var(--space-5);
+    border-radius: var(--radius-sm);
+    background-color: var(--color-primary);
+    color: var(--color-on-primary);
+    font-weight: var(--weight-semibold);
+    text-decoration: none;
+    box-shadow: var(--shadow-md);
+
+    &:focus {
+      inset-block-start: var(--space-4);
+    }
+  }
+
+  .section {
+    padding-block: clamp(var(--space-12), 6vw, var(--space-24));
+
+    &.section--tinted {
+      background-color: var(--color-background-alt);
+      border-block: 1px solid var(--color-border);
+    }
+  }
+
+  .section__header {
+    display: flex;
+    flex-direction: column;
+    gap: var(--space-3);
+    margin-block-end: clamp(var(--space-8), 4vw, var(--space-12));
+
+    &.section__header--split {
+      @media (min-width: 48rem) {
+        flex-direction: row;
+        align-items: flex-end;
+        justify-content: space-between;
+        gap: var(--space-6);
+      }
+    }
+  }
+
+  .section__title-group {
+    display: flex;
+    flex-direction: column;
+    gap: var(--space-2);
+    max-width: 40rem;
+  }
+
+  .icon {
+    inline-size: 1.25em;
+    block-size: 1.25em;
+    flex-shrink: 0;
+  }
+
+  /* Apparition douce des sections pilotée par IntersectionObserver */
+  .reveal {
+    opacity: 1;
+    transform: none;
+    transition:
+      opacity var(--duration-slow) var(--ease-botanical),
+      transform var(--duration-slow) var(--ease-botanical);
+  }
+
+  .js-ready .reveal {
+    opacity: 0;
+    transform: translateY(1rem);
+
+    &.is-visible {
+      opacity: 1;
+      transform: translateY(0);
+    }
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    .js-ready .reveal {
+      opacity: 1;
+      transform: none;
+    }
+  }
+}

@@ -1,0 +1,124 @@
+/* ==========================================================================
+   Navigation principale & menu mobile — ERIA AirFresh
+   ========================================================================== */
+
+@layer layout {
+  .site-nav {
+    display: contents;
+
+    @media (min-width: 60rem) {
+      display: flex;
+      align-items: center;
+    }
+  }
+
+  .site-nav__list {
+    display: flex;
+    align-items: center;
+    gap: var(--space-2);
+  }
+
+  .site-nav__link {
+    position: relative;
+    display: inline-flex;
+    align-items: center;
+    min-block-size: 2.75rem;
+    padding-inline: var(--space-3);
+    border-radius: var(--radius-sm);
+    font-size: var(--text-sm);
+    font-weight: var(--weight-medium);
+    color: var(--color-text-secondary);
+    text-decoration: none;
+    transition:
+      color var(--duration-fast) var(--ease-botanical),
+      background-color var(--duration-fast) var(--ease-botanical);
+
+    &:hover {
+      color: var(--color-text-primary);
+      background-color: var(--color-surface-muted);
+    }
+
+    &.site-nav__link--active {
+      color: var(--color-primary);
+      font-weight: var(--weight-semibold);
+
+      &::after {
+        content: '';
+        position: absolute;
+        inset-inline: var(--space-3);
+        inset-block-end: 0.45rem;
+        block-size: 2px;
+        background-color: var(--color-primary);
+        border-radius: var(--radius-pill);
+      }
+    }
+  }
+
+  .site-nav__toggle {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    inline-size: 2.75rem;
+    block-size: 2.75rem;
+    border-radius: var(--radius-sm);
+    border: 1px solid var(--color-border-strong);
+    color: var(--color-text-primary);
+    background-color: var(--color-surface);
+    transition: background-color var(--duration-fast) var(--ease-botanical);
+
+    &:hover {
+      background-color: var(--color-surface-muted);
+    }
+
+    @media (min-width: 60rem) {
+      display: none;
+    }
+  }
+
+  @media (max-width: 59.99rem) {
+    .site-nav__drawer {
+      position: fixed;
+      inset-block-start: var(--header-height);
+      inset-inline: 0;
+      z-index: 90;
+      background-color: var(--color-background);
+      border-block-end: 1px solid var(--color-border);
+      padding: var(--space-5) clamp(1rem, 4vw, 2rem) var(--space-8);
+      box-shadow: var(--shadow-lg);
+      transform: translateY(-0.75rem);
+      opacity: 0;
+      visibility: hidden;
+      transition:
+        transform var(--duration-base) var(--ease-botanical),
+        opacity var(--duration-base) var(--ease-botanical),
+        visibility 0s linear var(--duration-base);
+
+      &.is-open {
+        transform: translateY(0);
+        opacity: 1;
+        visibility: visible;
+        transition:
+          transform var(--duration-base) var(--ease-botanical),
+          opacity var(--duration-base) var(--ease-botanical),
+          visibility 0s;
+      }
+    }
+
+    .site-nav__list {
+      flex-direction: column;
+      align-items: stretch;
+      gap: var(--space-1);
+    }
+
+    .site-nav__link {
+      padding-block: var(--space-3);
+      font-size: var(--text-base);
+
+      &.site-nav__link--active::after {
+        inset-inline: 0;
+        inset-block-end: 0.25rem;
+        inline-size: 2rem;
+      }
+    }
+  }
+}

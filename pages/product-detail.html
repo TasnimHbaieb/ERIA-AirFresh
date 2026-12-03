@@ -1,0 +1,220 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Détail produit — ERIA AirFresh</title>
+  <meta name="description" content="Consultez les notes olfactives, caractéristiques et conseils d'utilisation d'un parfum d'intérieur ERIA AirFresh.">
+  <link rel="icon" href="../assets/icons/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap">
+  <script>
+    try {
+      const savedTheme = localStorage.getItem('eria-theme');
+      if (savedTheme === 'dark' || (!savedTheme && window.matchMedia('(prefers-color-scheme: dark)').matches)) {
+        document.documentElement.dataset.theme = 'dark';
+      }
+    } catch {
+      /* Ignorer si localStorage est inaccessible */
+    }
+  </script>
+  <link rel="stylesheet" href="../css/main.css">
+  <script type="module" src="../js/main.js"></script>
+</head>
+<body data-page="product-detail" data-base-path="..">
+  <a class="skip-link" href="#main-content">Aller au contenu principal</a>
+  <div id="live-announcer" class="visually-hidden" aria-live="polite" aria-atomic="true"></div>
+
+  <header class="site-header">
+    <div class="container site-header__inner">
+      <a class="site-header__brand" href="../index.html" aria-label="ERIA AirFresh — Accueil">
+        <span class="site-header__logo-mark" aria-hidden="true">
+          <svg class="icon"><use href="../assets/icons/sprite.svg#icon-leaf"></use></svg>
+        </span>
+        <span class="site-header__brand-text">
+          <span class="site-header__brand-name">ERIA AirFresh</span>
+          <span class="site-header__brand-sub">Atelier botanique</span>
+        </span>
+      </a>
+
+      <nav class="site-nav" aria-label="Navigation principale">
+        <div id="primary-navigation" class="site-nav__drawer" data-nav-drawer>
+          <ul class="site-nav__list">
+            <li><a class="site-nav__link" href="../index.html">Accueil</a></li>
+            <li><a class="site-nav__link site-nav__link--active" href="./products.html" aria-current="page">Catalogue</a></li>
+            <li><a class="site-nav__link" href="./about.html">À propos</a></li>
+            <li><a class="site-nav__link" href="./contact.html">Contact</a></li>
+          </ul>
+        </div>
+      </nav>
+
+      <div class="site-header__actions">
+        <a class="icon-btn site-header__fav-link" href="./products.html?favorites=1" aria-label="Voir mes produits favoris">
+          <svg class="icon" aria-hidden="true"><use href="../assets/icons/sprite.svg#icon-heart"></use></svg>
+          <span class="favorites-pill" data-favorites-count>0</span>
+        </a>
+        <button class="icon-btn" type="button" data-theme-toggle aria-pressed="false" aria-label="Activer le mode sombre">
+          <svg class="icon" aria-hidden="true"><use href="../assets/icons/sprite.svg#icon-moon"></use></svg>
+          <span data-theme-label>Sombre</span>
+        </button>
+        <button class="site-nav__toggle" type="button" data-nav-toggle aria-expanded="false" aria-controls="primary-navigation" aria-label="Ouvrir le menu de navigation">
+          <svg class="icon" aria-hidden="true"><use href="../assets/icons/sprite.svg#icon-menu"></use></svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <section class="section">
+      <div class="container">
+        <nav class="breadcrumb" aria-label="Fil d'Ariane">
+          <a class="breadcrumb__link" href="../index.html">Accueil</a>
+          <span aria-hidden="true">/</span>
+          <a class="breadcrumb__link" href="./products.html">Catalogue</a>
+          <span aria-hidden="true">/</span>
+          <span id="detail-breadcrumb-current" aria-current="page">Fiche produit</span>
+        </nav>
+
+        <noscript>
+          <div class="product-not-found">
+            <h1>Consultation sans JavaScript</h1>
+            <p>L'affichage dynamique d'une fiche produit par identifiant nécessite JavaScript. Vous pouvez parcourir les créations principales depuis notre catalogue.</p>
+            <a class="btn btn--primary" href="./products.html">Retourner au catalogue</a>
+          </div>
+        </noscript>
+
+        <div id="product-detail-view" class="product-detail" hidden>
+          <div id="detail-media" class="product-detail__media"></div>
+
+          <div class="product-detail__info">
+            <div class="product-detail__header">
+              <div class="cluster">
+                <span id="detail-category" class="eyebrow">Catégorie</span>
+                <span id="detail-badge" class="badge badge--accent" hidden></span>
+              </div>
+              <h1 id="detail-title">Chargement du produit…</h1>
+              <div class="product-detail__price-row">
+                <span id="detail-price" class="product-detail__price">—</span>
+                <span id="detail-volume" class="product-detail__volume"></span>
+              </div>
+            </div>
+
+            <p id="detail-description" class="lead"></p>
+
+            <div class="product-detail__actions">
+              <button id="detail-favorite-btn" class="btn btn--primary" type="button" data-favorite-toggle aria-pressed="false">
+                <svg class="icon" aria-hidden="true"><use href="../assets/icons/sprite.svg#icon-heart"></use></svg>
+                <span data-favorite-text>Ajouter aux favoris</span>
+              </button>
+              <a class="btn btn--secondary" href="./contact.html">Demander un conseil olfactif</a>
+            </div>
+
+            <div>
+              <h2 class="eyebrow">Pyramide olfactive</h2>
+              <div class="olfactory-pyramid">
+                <div class="olfactory-pyramid__tier">
+                  <span class="olfactory-pyramid__label">Notes de tête</span>
+                  <span id="detail-notes-top" class="olfactory-pyramid__notes"></span>
+                </div>
+                <div class="olfactory-pyramid__tier">
+                  <span class="olfactory-pyramid__label">Notes de cœur</span>
+                  <span id="detail-notes-heart" class="olfactory-pyramid__notes"></span>
+                </div>
+                <div class="olfactory-pyramid__tier">
+                  <span class="olfactory-pyramid__label">Notes de fond</span>
+                  <span id="detail-notes-base" class="olfactory-pyramid__notes"></span>
+                </div>
+              </div>
+            </div>
+
+            <div>
+              <h2 class="eyebrow">Caractéristiques détaillées</h2>
+              <dl id="detail-specs" class="specs-list"></dl>
+            </div>
+          </div>
+        </div>
+
+        <div id="product-not-found" class="product-not-found" hidden>
+          <span class="eyebrow">Référence introuvable</span>
+          <h1>Ce produit n'existe pas ou n'est plus disponible</h1>
+          <p>L'identifiant demandé dans l'adresse ne correspond à aucune création du catalogue ERIA AirFresh.</p>
+          <a class="btn btn--primary" href="./products.html">
+            <svg class="icon" aria-hidden="true"><use href="../assets/icons/sprite.svg#icon-arrow-left"></use></svg>
+            <span>Revenir au catalogue</span>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <section id="related-products-section" class="section section--tinted" aria-labelledby="related-title">
+      <div class="container">
+        <div class="section__header section__header--split">
+          <div class="section__title-group">
+            <span class="eyebrow">Prolonger l'accord</span>
+            <h2 id="related-title">Suggestions similaires</h2>
+          </div>
+          <a class="btn btn--ghost" href="./products.html">Tout le catalogue</a>
+        </div>
+
+        <div id="related-products-grid" class="grid grid--3"></div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="site-footer__grid">
+        <div>
+          <a class="site-header__brand" href="../index.html">
+            <span class="site-header__logo-mark" aria-hidden="true">
+              <svg class="icon"><use href="../assets/icons/sprite.svg#icon-leaf"></use></svg>
+            </span>
+            <span class="site-header__brand-text">
+              <span class="site-header__brand-name">ERIA AirFresh</span>
+              <span class="site-header__brand-sub">Atelier botanique</span>
+            </span>
+          </a>
+          <p class="site-footer__brand-desc">
+            Parfums d'intérieur, diffuseurs et brumes botaniques formulés pour une atmosphère sereine et durable.
+          </p>
+        </div>
+
+        <div>
+          <h2 class="site-footer__heading">Navigation</h2>
+          <ul class="site-footer__list">
+            <li><a class="site-footer__link" href="../index.html">Accueil</a></li>
+            <li><a class="site-footer__link" href="./products.html">Catalogue produits</a></li>
+            <li><a class="site-footer__link" href="./about.html">À propos d'ERIA</a></li>
+            <li><a class="site-footer__link" href="./contact.html">Contact</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h2 class="site-footer__heading">Catégories</h2>
+          <ul class="site-footer__list">
+            <li><a class="site-footer__link" href="./products.html?category=diffuseurs">Diffuseurs</a></li>
+            <li><a class="site-footer__link" href="./products.html?category=sprays">Sprays d'ambiance</a></li>
+            <li><a class="site-footer__link" href="./products.html?category=bougies">Bougies botaniques</a></li>
+            <li><a class="site-footer__link" href="./products.html?category=brumes">Brumes de linge</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h2 class="site-footer__heading">Atelier fictif</h2>
+          <ul class="site-footer__list">
+            <li class="site-footer__link">14 Rue des Herbages, 69002 Lyon</li>
+            <li class="site-footer__link">bonjour@eria-airfresh.exemple</li>
+            <li class="site-footer__link">Projet universitaire — Sans vente réelle</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="site-footer__bottom">
+        <p>© 2026 ERIA AirFresh — Marque fictive réalisée dans le cadre d'un projet d'intégration Web.</p>
+        <p>HTML5 sémantique • CSS3 natif • JavaScript ES6 • WCAG 2.2 AA</p>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>

@@ -1,0 +1,128 @@
+/* ==========================================================================
+   Formulaires & validation accessible (BEM) — ERIA AirFresh
+   ========================================================================== */
+
+@layer components {
+  .form {
+    display: flex;
+    flex-direction: column;
+    gap: var(--space-5);
+  }
+
+  .form__row {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: var(--space-5);
+
+    @media (min-width: 40rem) {
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+  }
+
+  .form__field {
+    display: flex;
+    flex-direction: column;
+    gap: var(--space-2);
+  }
+
+  .form__label {
+    font-size: var(--text-sm);
+    font-weight: var(--weight-semibold);
+    color: var(--color-text-primary);
+  }
+
+  .form__required {
+    color: var(--color-accent);
+  }
+
+  .form__control {
+    inline-size: 100%;
+    min-block-size: 2.875rem;
+    padding: 0.65rem 0.95rem;
+    border-radius: var(--radius-sm);
+    border: 1px solid var(--input-border);
+    background-color: var(--input-background);
+    color: var(--input-text);
+    transition:
+      border-color var(--duration-fast) var(--ease-botanical),
+      box-shadow var(--duration-fast) var(--ease-botanical);
+
+    &::placeholder {
+      color: var(--input-placeholder);
+    }
+
+    &:hover {
+      border-color: var(--color-primary);
+    }
+
+    &:focus {
+      outline: none;
+      border-color: var(--color-primary);
+      box-shadow: 0 0 0 3px rgb(135 145 122 / 0.28);
+    }
+
+    &[aria-invalid='true'] {
+      border-color: var(--color-danger);
+    }
+  }
+
+  textarea.form__control {
+    min-block-size: 8.5rem;
+    resize: vertical;
+  }
+
+  .form__checkbox-wrap {
+    display: flex;
+    align-items: flex-start;
+    gap: var(--space-3);
+  }
+
+  .form__checkbox {
+    inline-size: 1.25rem;
+    block-size: 1.25rem;
+    margin-block-start: 0.15rem;
+    accent-color: var(--color-primary);
+    flex-shrink: 0;
+  }
+
+  .form__checkbox-label {
+    font-size: var(--text-sm);
+    color: var(--color-text-secondary);
+    cursor: pointer;
+  }
+
+  .form__error {
+    min-block-size: 1.15rem;
+    font-size: var(--text-xs);
+    font-weight: var(--weight-medium);
+    color: var(--color-danger);
+
+    &:empty {
+      display: none;
+    }
+  }
+
+  .form__status {
+    padding: var(--space-4) var(--space-5);
+    border-radius: var(--radius-sm);
+    font-size: var(--text-sm);
+    font-weight: var(--weight-medium);
+    border: 1px solid transparent;
+
+    &:empty {
+      display: none;
+    }
+
+    &.form__status--success {
+      background-color: var(--color-surface-sage);
+      border-color: var(--color-success);
+      color: var(--color-success);
+    }
+
+    &.form__status--error {
+      background-color: rgb(184 59 50 / 0.08);
+      border-color: var(--color-danger);
+      color: var(--color-danger);
+    }
+  }
+}

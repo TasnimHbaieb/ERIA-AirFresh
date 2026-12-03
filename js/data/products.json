@@ -1,0 +1,308 @@
+{
+  "brand": "ERIA AirFresh",
+  "currency": "EUR",
+  "categories": [
+    {
+      "id": "diffuseurs",
+      "label": "Diffuseurs",
+      "description": "Diffusion continue par capillarité ou brumisation ultrasonique."
+    },
+    {
+      "id": "sprays",
+      "label": "Sprays d'ambiance",
+      "description": "Vaporisations immédiates aux extraits botaniques concentrés."
+    },
+    {
+      "id": "bougies",
+      "label": "Bougies botaniques",
+      "description": "Cire végétale coulée à la main, mèche coton non blanchie."
+    },
+    {
+      "id": "brumes",
+      "label": "Brumes de linge",
+      "description": "Voiles parfumés doux sans alcool agressif pour textiles et air."
+    }
+  ],
+  "products": [
+    {
+      "id": "diff-bois-cedre",
+      "name": "Diffuseur Cèdre & Sauge Blanche",
+      "category": "diffuseurs",
+      "categoryLabel": "Diffuseurs",
+      "price": 48,
+      "volume": "200 ml",
+      "duration": "12 à 16 semaines",
+      "featured": true,
+      "badge": "Best-seller",
+      "shortDescription": "Un équilibre boisé et aromatique qui ancre votre salon dans une sérénité durable.",
+      "fullDescription": "Formulé à partir d'huiles essentielles de cèdre de l'Atlas et de sauge blanche récoltée de manière raisonnée, ce diffuseur par capillarité libère progressivement une atmosphère apaisante et structurée. Ses tiges de rotin teintées assurent une diffusion homogène sans flamme ni électricité.",
+      "olfactoryNotes": {
+        "top": ["Sauge blanche", "Baies de genièvre"],
+        "heart": ["Cèdre de l'Atlas", "Cyprès vert"],
+        "base": ["Vétiver fumé", "Mousse de chêne"]
+      },
+      "specs": {
+        "Contenance": "200 ml",
+        "Autonomie": "12 à 16 semaines",
+        "Composition": "Base végétale sans phtalates, 8 tiges en rotin naturel",
+        "Surface recommandée": "Jusqu'à 45 m²",
+        "Flacon": "Verre ambré recyclable fabriqué en Europe"
+      },
+      "image": "diff-bois-cedre",
+      "imageFormat": "jpg",
+      "imageAlt": "Flacon diffuseur en verre ambré Cèdre et Sauge Blanche avec bâtonnets de rotin noir posé près d'une écorce de cèdre"
+    },
+    {
+      "id": "spray-figuier-sauvage",
+      "name": "Spray d'Ambiance Figuier Sauvage",
+      "category": "sprays",
+      "categoryLabel": "Sprays d'ambiance",
+      "price": 32,
+      "volume": "100 ml",
+      "duration": "Environ 400 vaporisations",
+      "featured": true,
+      "badge": "Coup de cœur",
+      "shortDescription": "La fraîcheur verte des feuilles de figuier froissées sous le soleil d'été.",
+      "fullDescription": "En deux pressions, le spray Figuier Sauvage transforme l'atmosphère d'une pièce. Son accord végétal associe la sève lactée de figue verte à une pointe d'écorce boisée et de feuille de cassis, pour une sensation immédiate d'air renouvelé.",
+      "olfactoryNotes": {
+        "top": ["Feuille de figuier", "Bourgeon de cassis"],
+        "heart": ["Figue verte lactée", "Galbanum"],
+        "base": ["Bois de figuier", "Musc végétal"]
+      },
+      "specs": {
+        "Contenance": "100 ml",
+        "Utilisation": "Environ 400 vaporisations",
+        "Composition": "Alcool de betterave bio, extraits aromatiques naturels",
+        "Vaporisateur": "Verre dépoli sauge avec pompe laiton brossé",
+        "Origine": "Formulé et conditionné en France"
+      },
+      "image": "spray-figuier-sauvage",
+      "imageFormat": "jpg",
+      "imageAlt": "Flacon spray en verre dépoli vert sauge Figuier Sauvage avec buse en laiton posé près d'une feuille de figuier"
+    },
+    {
+      "id": "bougie-terre-ambre",
+      "name": "Bougie Botanique Terre d'Ambre",
+      "category": "bougies",
+      "categoryLabel": "Bougies botaniques",
+      "price": 39,
+      "volume": "190 g",
+      "duration": "50 heures de combustion",
+      "featured": true,
+      "badge": "Édition atelier",
+      "shortDescription": "Une chaleur résineuse et feutrée dans un pot en grès brut réutilisable.",
+      "fullDescription": "Coulée à la main dans un pot en grès terre cuite façonné en petite série, la bougie Terre d'Ambre associe cire de soja et de colza européens sans paraffine. À la flamme, le labdanum et le benjoin réchauffent la pièce d'un sillage enveloppant.",
+      "olfactoryNotes": {
+        "top": ["Cardamome douce", "Écorce de cannelle"],
+        "heart": ["Résine de labdanum", "Fève tonka"],
+        "base": ["Ambre minéral", "Bois de santal"]
+      },
+      "specs": {
+        "Poids net": "190 g",
+        "Combustion": "Jusqu'à 50 heures",
+        "Cire": "100 % cire végétale (soja & colza sans OGM)",
+        "Mèche": "Coton tressé non traité",
+        "Contenant": "Grès artisanal réutilisable"
+      },
+      "image": "bougie-terre-ambre",
+      "imageFormat": "svg",
+      "imageAlt": "Bougie en pot de grès brun Terre d'Ambre allumée à côté de cristaux d'ambre sur pierre calcaire"
+    },
+    {
+      "id": "brume-lin-lavande",
+      "name": "Brume de Linge Lin & Lavande Fine",
+      "category": "brumes",
+      "categoryLabel": "Brumes de linge",
+      "price": 28,
+      "volume": "150 ml",
+      "duration": "Environ 500 vaporisations",
+      "featured": true,
+      "badge": "Essentiel nuit",
+      "shortDescription": "Un voile léger pour draps, rideaux et coussins, pensé pour le repos.",
+      "fullDescription": "Spécialement formulée sans agents tachants, la brume Lin & Lavande Fine dépose sur le linge de maison la pureté du coton fraîchement lavé mêlée à la lavande fine de Haute-Provence et une touche de camomille romaine.",
+      "olfactoryNotes": {
+        "top": ["Fleur de coton", "Bergamote douce"],
+        "heart": ["Lavande fine", "Camomille romaine"],
+        "base": ["Bois blanc", "Iris poudré"]
+      },
+      "specs": {
+        "Contenance": "150 ml",
+        "Formule": "Base aqueuse douce, ne tache pas les textiles clairs",
+        "Usage": "Draps, plaids, rideaux et air ambiant",
+        "Flacon": "Verre givré avec bouchon bois de hêtre",
+        "Précaution": "Sans colorant ni conservateur controversé"
+      },
+      "image": "brume-lin-lavande",
+      "imageFormat": "jpg",
+      "imageAlt": "Flacon brume de linge en verre givré avec capuchon bois posé sur du lin beige et un brin de lavande"
+    },
+    {
+      "id": "diff-vetiver-bergamote",
+      "name": "Diffuseur Vétiver & Bergamote",
+      "category": "diffuseurs",
+      "categoryLabel": "Diffuseurs",
+      "price": 54,
+      "volume": "250 ml",
+      "duration": "16 à 20 semaines",
+      "featured": false,
+      "badge": "Grand format",
+      "shortDescription": "L'éclat zesté de la bergamote équilibré par la profondeur racinaire du vétiver.",
+      "fullDescription": "Conçu pour les grands espaces de vie ou les bureaux lumineux, ce grand format de 250 ml marie la vivacité de la bergamote de Calabre à la noblesse terreuse du vétiver d'Haïti. Son verre vert forêt protège la fragrance de la lumière.",
+      "olfactoryNotes": {
+        "top": ["Bergamote de Calabre", "Petit-grain"],
+        "heart": ["Feuille de thé noir", "Poivre rose"],
+        "base": ["Vétiver d'Haïti", "Cèdre blanc"]
+      },
+      "specs": {
+        "Contenance": "250 ml",
+        "Autonomie": "16 à 20 semaines",
+        "Composition": "Huiles essentielles naturelles, sans alcool dénaturé",
+        "Surface recommandée": "35 à 65 m²",
+        "Flacon": "Verre épais vert forêt teinté dans la masse"
+      },
+      "image": "diff-vetiver-bergamote",
+      "imageFormat": "jpg",
+      "imageAlt": "Diffuseur en verre vert forêt Vétiver et Bergamote avec tiges claires près d'une demi-bergamote"
+    },
+    {
+      "id": "diff-ultrason-ceramique",
+      "name": "Diffuseur Céramique Écho",
+      "category": "diffuseurs",
+      "categoryLabel": "Diffuseurs",
+      "price": 89,
+      "volume": "Réservoir 180 ml",
+      "duration": "Diffusion 4 h / 8 h par cycle",
+      "featured": false,
+      "badge": "Nouveau",
+      "shortDescription": "Brumisation ultrasonique à froid sous une cloche en porcelaine mate striée.",
+      "fullDescription": "Le diffuseur électrique Écho préserve l'intégrité des huiles essentielles grâce à une vibration ultrasonique à froid silencieuse (< 22 dB). Sa cloche en céramique mate non émaillée s'intègre comme un objet sculptural dans tout intérieur.",
+      "olfactoryNotes": {
+        "top": ["Compatibilité universelle"],
+        "heart": ["Brume froide micro-fine"],
+        "base": ["Arrêt automatique sécurisé"]
+      },
+      "specs": {
+        "Capacité": "Réservoir 180 ml",
+        "Modes": "Continu 4 h ou intermittent 8 h",
+        "Niveau sonore": "Silencieux (< 22 dB)",
+        "Matériaux": "Porcelaine mate & base polypropylène sans BPA",
+        "Alimentation": "Câble USB-C tressé fourni (adaptateur inclus)"
+      },
+      "image": "diff-ultrason-ceramique",
+      "imageFormat": "svg",
+      "imageAlt": "Diffuseur ultrasonique en céramique blanche striée émettant une fine brume froide près d'une feuille d'eucalyptus"
+    },
+    {
+      "id": "spray-neroli-the",
+      "name": "Spray Néroli & Thé Blanc",
+      "category": "sprays",
+      "categoryLabel": "Sprays d'ambiance",
+      "price": 34,
+      "volume": "100 ml",
+      "duration": "Environ 400 vaporisations",
+      "featured": false,
+      "badge": "Floral pur",
+      "shortDescription": "Une signature lumineuse de fleur d'oranger infusée aux feuilles de thé blanc.",
+      "fullDescription": "Inspiré des matinées méditerranéennes, Néroli & Thé Blanc éclaire instantanément l'entrée ou la chambre. Le néroli distillée à la vapeur apporte une douceur florale aérienne sans jamais devenir sucrée.",
+      "olfactoryNotes": {
+        "top": ["Mandarine verte", "Fleur de citronnier"],
+        "heart": ["Néroli du Maroc", "Thé blanc Pai Mu Tan"],
+        "base": ["Bois de cachemire", "Ambrette"]
+      },
+      "specs": {
+        "Contenance": "100 ml",
+        "Utilisation": "Environ 400 vaporisations",
+        "Composition": "96 % d'ingrédients d'origine naturelle",
+        "Flacon": "Verre recyclable rechargeable",
+        "Origine": "Assemblé à Grasse"
+      },
+      "image": "spray-neroli-the",
+      "imageFormat": "svg",
+      "imageAlt": "Flacon spray d'ambiance Néroli et Thé Blanc posé près de fleurs d'oranger blanches et de feuilles de thé"
+    },
+    {
+      "id": "bougie-pin-eucalyptus",
+      "name": "Bougie Pin Maritime & Eucalyptus",
+      "category": "bougies",
+      "categoryLabel": "Bougies botaniques",
+      "price": 42,
+      "volume": "210 g",
+      "duration": "55 heures de combustion",
+      "featured": false,
+      "badge": "Respirant",
+      "shortDescription": "Un souffle forestier vivifiant après la pluie, entre aiguilles de pin et eucalyptus.",
+      "fullDescription": "Idéale pour rafraîchir l'air en fin de journée, cette bougie mêle la résine fraîche du pin maritime des Landes à la clarté camphrée de l'eucalyptus globulus, adoucie par une pointe de romarin.",
+      "olfactoryNotes": {
+        "top": ["Eucalyptus globulus", "Romarin frais"],
+        "heart": ["Aiguilles de pin maritime", "Basilic vert"],
+        "base": ["Sève de sapin", "Cèdre blanc"]
+      },
+      "specs": {
+        "Poids net": "210 g",
+        "Combustion": "Jusqu'à 55 heures",
+        "Cire": "Cire végétale européenne biodégradable",
+        "Contenant": "Verre épais vert sauge fumé",
+        "Mèche": "Coton pur sans âme métallique"
+      },
+      "image": "bougie-pin-eucalyptus",
+      "imageFormat": "jpg",
+      "imageAlt": "Bougie en verre vert sauge fumé Pin Maritime et Eucalyptus entourée de branches de pin et d'eucalyptus"
+    },
+    {
+      "id": "brume-atelier-eucalyptus",
+      "name": "Brume Purifiante Eucalyptus & Menthe",
+      "category": "brumes",
+      "categoryLabel": "Brumes de linge",
+      "price": 30,
+      "volume": "150 ml",
+      "duration": "Environ 500 vaporisations",
+      "featured": false,
+      "badge": "Assainissant",
+      "shortDescription": "Neutralise les odeurs tenaces avec un complexe d'huiles essentielles pures.",
+      "fullDescription": "Conçue pour les pièces de vie, dressings et espaces de travail, cette brume purifiante associe eucalyptus radié, menthe poivrée et zeste de citron vert pour assainir l'atmosphère et laisser une fraîcheur cristalline.",
+      "olfactoryNotes": {
+        "top": ["Menthe poivrée", "Citron vert pressé"],
+        "heart": ["Eucalyptus radié", "Ravintsara"],
+        "base": ["Pin sylvestre", "Vétiver clair"]
+      },
+      "specs": {
+        "Contenance": "150 ml",
+        "Action": "Neutralisation active des odeurs par complexes terpéniques",
+        "Composition": "100 % huiles essentielles pures et bio",
+        "Flacon": "Verre ambré protecteur UV",
+        "Origine": "Laboratoire botanique ERIA"
+      },
+      "image": "brume-atelier-eucalyptus",
+      "imageFormat": "svg",
+      "imageAlt": "Flacon spray purifiant en verre ambré Eucalyptus et Menthe posé près de feuilles d'eucalyptus et de menthe fraîche"
+    },
+    {
+      "id": "coffret-decouverte-herbarium",
+      "name": "Coffret Découverte Herbarium",
+      "category": "sprays",
+      "categoryLabel": "Sprays d'ambiance",
+      "price": 68,
+      "volume": "3 × 50 ml",
+      "duration": "Environ 600 vaporisations au total",
+      "featured": false,
+      "badge": "Coffret cadeau",
+      "shortDescription": "Trois formats nomades de nos créations emblématiques dans un écrin en carton brut.",
+      "fullDescription": "Le Coffret Herbarium rassemble trois sprays de 50 ml — Figuier Sauvage, Néroli & Thé Blanc et Cèdre & Sauge — pour explorer l'univers ERIA AirFresh au fil des pièces et des saisons. Présenté dans un coffret rigide en papier recyclé gaufré.",
+      "olfactoryNotes": {
+        "top": ["Figuier vert & Néroli"],
+        "heart": ["Thé blanc & Sauge"],
+        "base": ["Cèdre de l'Atlas & Musc végétal"]
+      },
+      "specs": {
+        "Contenu": "3 flacons verre de 50 ml",
+        "Fragrances": "Figuier Sauvage, Néroli & Thé Blanc, Cèdre & Sauge",
+        "Coffret": "Carton recyclé certifié FSC sans pelliculage plastique",
+        "Format": "Adapté au bagage cabine",
+        "Idée usage": "Découverte ou cadeau d'intérieur"
+      },
+      "image": "coffret-decouverte-herbarium",
+      "imageFormat": "svg",
+      "imageAlt": "Coffret découverte Herbarium contenant trois flacons vaporisateurs en verre minimalistes dans un écrin beige gaufré"
+    }
+  ]
+}

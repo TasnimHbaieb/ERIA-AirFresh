@@ -1,0 +1,104 @@
+/* ==========================================================================
+   En-tête du site (BEM) — ERIA AirFresh
+   ========================================================================== */
+
+@layer components {
+  .site-header {
+    position: sticky;
+    inset-block-start: 0;
+    z-index: 100;
+    min-block-size: var(--header-height);
+    background-color: var(--header-background);
+    backdrop-filter: blur(12px);
+    border-block-end: 1px solid var(--header-border);
+    transition: background-color var(--duration-base) var(--ease-botanical);
+  }
+
+  .site-header__inner {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: var(--space-2);
+    min-block-size: var(--header-height);
+
+    @media (min-width: 48rem) {
+      gap: var(--space-4);
+    }
+  }
+
+  .site-header__brand {
+    display: inline-flex;
+    align-items: center;
+    gap: var(--space-2);
+    text-decoration: none;
+    color: var(--color-text-primary);
+    flex-shrink: 0;
+    min-inline-size: 0;
+
+    @media (min-width: 48rem) {
+      gap: var(--space-3);
+    }
+  }
+
+  .site-header__logo-mark {
+    display: grid;
+    place-items: center;
+    inline-size: 2.15rem;
+    block-size: 2.15rem;
+    border-radius: var(--radius-sm);
+    background-color: var(--palette-forest-800);
+    color: var(--palette-cream-100);
+    flex-shrink: 0;
+
+    @media (min-width: 48rem) {
+      inline-size: 2.35rem;
+      block-size: 2.35rem;
+    }
+  }
+
+  .site-header__brand-text {
+    display: flex;
+    flex-direction: column;
+    line-height: 1.05;
+  }
+
+  .site-header__brand-name {
+    font-family: var(--font-family-serif);
+    font-size: clamp(1.05rem, 3.3vw, 1.35rem);
+    font-weight: var(--weight-semibold);
+    letter-spacing: 0.025em;
+    white-space: nowrap;
+  }
+
+  .site-header__brand-sub {
+    display: none;
+    font-size: 0.65rem;
+    font-weight: var(--weight-medium);
+    letter-spacing: 0.16em;
+    text-transform: uppercase;
+    color: var(--color-text-muted);
+
+    @media (min-width: 30rem) {
+      display: block;
+    }
+  }
+
+  .site-header__actions {
+    display: flex;
+    align-items: center;
+    gap: var(--space-2);
+    flex-shrink: 0;
+  }
+
+  [data-theme-label] {
+    display: none;
+
+    @media (min-width: 32rem) {
+      display: inline;
+    }
+  }
+
+  .site-header__fav-link {
+    text-decoration: none;
+  }
+}

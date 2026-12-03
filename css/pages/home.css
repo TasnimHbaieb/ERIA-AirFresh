@@ -1,0 +1,220 @@
+/* ==========================================================================
+   Page d'accueil (BEM) — ERIA AirFresh
+   ========================================================================== */
+
+@layer pages {
+  .hero {
+    padding-block: clamp(var(--space-8), 5vw, var(--space-16));
+    background: linear-gradient(
+      180deg,
+      var(--color-background-alt) 0%,
+      var(--color-background) 100%
+    );
+    border-block-end: 1px solid var(--color-border);
+  }
+
+  .hero__grid {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: clamp(var(--space-8), 5vw, var(--space-12));
+    align-items: center;
+
+    @media (min-width: 60rem) {
+      grid-template-columns: minmax(0, 1fr) minmax(0, 1.05fr);
+    }
+  }
+
+  .hero__content {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: var(--space-5);
+  }
+
+  .hero__title {
+    max-width: 14ch;
+  }
+
+  .hero__actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: var(--space-3);
+    margin-block-start: var(--space-2);
+  }
+
+  .hero__stats {
+    display: flex;
+    flex-wrap: wrap;
+    gap: var(--space-6);
+    padding-block-start: var(--space-4);
+    border-block-start: 1px solid var(--color-border);
+    inline-size: 100%;
+  }
+
+  .hero__stat {
+    display: flex;
+    flex-direction: column;
+    gap: 0.15rem;
+  }
+
+  .hero__stat-value {
+    font-family: var(--font-family-serif);
+    font-size: var(--text-2xl);
+    font-weight: var(--weight-semibold);
+    color: var(--color-primary);
+  }
+
+  .hero__stat-label {
+    font-size: var(--text-xs);
+    color: var(--color-text-muted);
+  }
+
+  .hero__media {
+    position: relative;
+    border-radius: var(--radius-lg);
+    overflow: hidden;
+    background-color: var(--color-surface-muted);
+    box-shadow: var(--shadow-lg);
+    aspect-ratio: 16 / 10;
+
+    & picture,
+    & img {
+      display: block;
+      inline-size: 100%;
+      block-size: 100%;
+      object-fit: cover;
+    }
+  }
+
+  /* Catégories */
+  .category-card {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    gap: var(--space-4);
+    padding: var(--space-6);
+    border-radius: var(--radius-md);
+    background-color: var(--color-surface);
+    border: 1px solid var(--color-border);
+    text-decoration: none;
+    transition:
+      transform var(--duration-base) var(--ease-botanical),
+      border-color var(--duration-base) var(--ease-botanical),
+      box-shadow var(--duration-base) var(--ease-botanical);
+
+    &:hover {
+      transform: translateY(-3px);
+      border-color: var(--color-primary);
+      box-shadow: var(--shadow-md);
+    }
+  }
+
+  .category-card__icon {
+    display: grid;
+    place-items: center;
+    inline-size: 3rem;
+    block-size: 3rem;
+    border-radius: var(--radius-sm);
+    background-color: var(--color-surface-sage);
+    color: var(--color-primary);
+  }
+
+  .category-card__title {
+    font-family: var(--font-family-serif);
+    font-size: 1.5rem;
+    color: var(--color-text-primary);
+  }
+
+  .category-card__desc {
+    font-size: var(--text-sm);
+    color: var(--color-text-secondary);
+  }
+
+  .category-card__cta {
+    display: inline-flex;
+    align-items: center;
+    gap: var(--space-2);
+    font-size: var(--text-xs);
+    font-weight: var(--weight-semibold);
+    text-transform: uppercase;
+    letter-spacing: 0.08em;
+    color: var(--color-primary);
+  }
+
+  /* Avantages */
+  .benefit-card {
+    display: flex;
+    flex-direction: column;
+    gap: var(--space-3);
+    padding: var(--space-6);
+    border-radius: var(--radius-md);
+    background-color: var(--color-surface);
+    border: 1px solid var(--color-border);
+  }
+
+  .benefit-card__icon {
+    display: inline-grid;
+    place-items: center;
+    inline-size: 2.75rem;
+    block-size: 2.75rem;
+    border-radius: var(--radius-pill);
+    background-color: var(--color-surface-sage);
+    color: var(--color-primary);
+  }
+
+  /* Storytelling */
+  .story__media {
+    border-radius: var(--radius-lg);
+    overflow: hidden;
+    box-shadow: var(--shadow-md);
+    aspect-ratio: 4 / 3;
+    background-color: var(--color-surface-muted);
+
+    & picture,
+    & img {
+      display: block;
+      inline-size: 100%;
+      block-size: 100%;
+      object-fit: cover;
+    }
+  }
+
+  .story__content {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: var(--space-4);
+  }
+
+  /* Newsletter */
+  .newsletter-box {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: var(--space-6);
+    padding: clamp(var(--space-6), 4vw, var(--space-12));
+    border-radius: var(--radius-lg);
+    background-color: var(--color-surface-sage);
+    border: 1px solid var(--color-border);
+    align-items: center;
+
+    @media (min-width: 56rem) {
+      grid-template-columns: minmax(0, 1.1fr) minmax(0, 0.9fr);
+    }
+  }
+
+  .newsletter-box__form {
+    display: flex;
+    flex-direction: column;
+    gap: var(--space-3);
+  }
+
+  .newsletter-box__row {
+    display: flex;
+    flex-direction: column;
+    gap: var(--space-3);
+
+    @media (min-width: 34rem) {
+      flex-direction: row;
+    }
+  }
+}
